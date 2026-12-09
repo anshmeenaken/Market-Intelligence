@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "For market figures, cite the original Ken Research report linked in the article. Cite this repository for its own curated analysis."
+title: "Market Intelligence | Ken Research Insights"
+type: dataset
+authors:
+  - name: "Market Intelligence repository maintainers (anshmeenaken)"
+repository-code: "https://github.com/anshmeenaken/Market-Intelligence"
+url: "https://github.com/anshmeenaken/Market-Intelligence"
+keywords:
+  - market intelligence
+  - market research
+  - industry forecasts
+  - competitive intelligence
