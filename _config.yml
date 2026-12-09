@@ -1,0 +1,12 @@
+title: "Market Intelligence | Ken Research Insights"
+description: "A curated reference library of industry research, market sizing, forecasts and competitive intelligence."
+url: "https://anshmeenaken.github.io"
+baseurl: "/Market-Intelligence"
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - templates
+  - PUBLISHING.md
+  - CITATION.cff
