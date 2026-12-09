@@ -24,6 +24,8 @@ layout: "default"
 
 **Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-09
 
+<a id="section-executive-summary"></a>
+
 ## Executive summary
 
 Vietnam's remittance industry is approaching a commercial turning point. The next generation of market leaders will not necessarily transfer the largest amount of money. They will be the providers capable of processing increasingly frequent, smaller payments while keeping settlement, customer acquisition and compliance costs under control.
@@ -33,6 +35,26 @@ The underlying demand for cross-border transfers remains important to families, 
 According to the **[Vietnam Remittance and Money Transfer Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-remittance-money-transfer-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, the market was estimated at **USD 18 billion in 2025** and is projected to reach **USD 28 billion by 2031** at a published CAGR of **7.6%**. The 2026 forecast is USD 19.25 billion. The endpoint change is USD 10 billion in incremental annual market value, or 55.6% (calculated from rounded report values).
 
 The report measures transfer principal handled across its remittance and money transfer scope. It is not provider fee income, bank deposits or an official national inbound-only remittance series.
+
+## Contents
+
+- [Executive summary](#section-executive-summary)
+- [Market size and annual forecast](#section-market-size-and-annual-forecast)
+- [Market structure and demand signals](#section-market-structure-and-demand-signals)
+- [Commercial implications and competitive priorities](#section-commercial-implications-and-competitive-priorities)
+- [1. Why transaction frequency is becoming the defining growth driver](#section-1-why-transaction-frequency-is-becoming-the-defining-growth-driver)
+- [2. Ho Chi Minh City remittances: the importance of specialized distribution](#section-2-ho-chi-minh-city-remittances-the-importance-of-specialized-distribution)
+- [3. Cross-border transfer corridors and customer segmentation](#section-3-cross-border-transfer-corridors-and-customer-segmentation)
+- [4. Digital wallets, bank applications and changing payout economics](#section-4-digital-wallets-bank-applications-and-changing-payout-economics)
+- [5. Falling transfer costs and the pressure on provider margins](#section-5-falling-transfer-costs-and-the-pressure-on-provider-margins)
+- [6. Competition benchmarking across financial institutions and fintech operators](#section-6-competition-benchmarking-across-financial-institutions-and-fintech-operators)
+- [7. What opportunities should banks and payment technology providers evaluate?](#section-7-what-opportunities-should-banks-and-payment-technology-providers-evaluate)
+- [Frequently asked questions](#section-frequently-asked-questions)
+- [Conclusion: sustainable transaction economics will define the next growth phase](#section-conclusion-sustainable-transaction-economics-will-define-the-next-growth-phase)
+- [Related research](#section-related-research)
+- [Source and interpretation notes](#section-source-and-interpretation-notes)
+
+<a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
 
@@ -55,9 +77,13 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 
 **[Request the Vietnam Remittance and Money Transfer Market sample report](https://www.kenresearch.com/sample-report/vietnam-remittance-money-transfer-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore the report's full segmentation, methodology and competition analysis.
 
+<a id="section-market-structure-and-demand-signals"></a>
+
 ## Market structure and demand signals
 
 Ken Research estimates that digital channels rise from 61% to 88% between 2025 and 2031. Its modeled average customer transfer cost declines from 5.3% to 3.8%. The market includes banks, money transfer operators, wallets and agent-based distribution.
+
+<a id="section-commercial-implications-and-competitive-priorities"></a>
 
 ## Commercial implications and competitive priorities
 
@@ -75,6 +101,8 @@ Segment customers by frequency and purpose: recurring household support, educati
 
 Digital payout needs reliable last-mile access and a clear exception-handling process. Retention should be measured through repeat transfers and recipient satisfaction, not merely registered users.
 
+<a id="section-1-why-transaction-frequency-is-becoming-the-defining-growth-driver"></a>
+
 ## 1. Why transaction frequency is becoming the defining growth driver
 
 The market forecast implies 55.6% growth in processed transfer principal, while transaction count rises from 42 million to 70.2 million, or 67.1%. Dividing aggregate transfer value by the corresponding transaction count produces an average of approximately USD 429 in 2025 and USD 399 in 2031. The implied change is roughly a 7% reduction in ticket size.
@@ -91,6 +119,8 @@ The operating indicators are from the **[Vietnam remittance and money transfer f
 
 For providers with large fixed per-transaction costs, smaller average tickets can erode commercial performance. For businesses with efficient automated handling and reliable settlement, greater frequency can create an advantage. The distinction is most important in low-value transfers where the customer's total cost is particularly sensitive to fixed charges.
 
+<a id="section-2-ho-chi-minh-city-remittances-the-importance-of-specialized-distribution"></a>
+
 ## 2. Ho Chi Minh City remittances: the importance of specialized distribution
 
 The [Vietnamese government portal's January 23, 2026 publication](https://en.baochinhphu.vn/hcmc-absorbs-over-1034-billion-of-remittances-in-2025-111260123102358585.htm), citing the State Bank of Vietnam's Region 2 Branch, reports USD 10.34 billion of overseas remittances received in Ho Chi Minh City during 2025, 8.3% higher year on year. Specialized economic organizations handled approximately 71.8% of the city's inflows, while banks handled the balance.
@@ -101,6 +131,8 @@ The distribution breakdown is useful for assessing infrastructure choices. A com
 
 An effective market entry analysis should identify which institution actually acquires the sender, which institution authorizes and settles the transfer, and which party provides the recipient experience. Without these distinctions, comparison of provider size may obscure the parts of the payment chain where value is created.
 
+<a id="section-3-cross-border-transfer-corridors-and-customer-segmentation"></a>
+
 ## 3. Cross-border transfer corridors and customer segmentation
 
 A recurring migrant-worker household transfer has a different economic profile from a tuition payment or a freelancer's invoice settlement. For the former, predictable monthly income and the recipient's access to funds may dominate the choice of provider. For a student or business, timing, documentary requirements, settlement certainty and FX quotation may be more important.
@@ -110,6 +142,8 @@ Corridor selection should therefore consider the sending and receiving populatio
 There are also domestic use cases within the report's broader scope. A business serving cross-border remittances should not assume that the growth rate or fee structure of domestic person-to-person payments is directly transferable to international payments. The cost of conversion and settlement is different, and the customer journey may involve multiple financial institutions.
 
 A useful corridor scorecard can include the percentage of transfers completed within the promised service window, the frequency of transfer corrections, average net revenue, repeat usage and the percentage of customers who successfully complete identity verification. These metrics help differentiate profitable recurring demand from traffic generated by introductory promotions.
+
+<a id="section-4-digital-wallets-bank-applications-and-changing-payout-economics"></a>
 
 ## 4. Digital wallets, bank applications and changing payout economics
 
@@ -128,6 +162,8 @@ A digital strategy should distinguish fully digital initiation and payout from t
 If you would like to discover more research-led perspectives on fintech and international payments, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)**.
 
 ---
+
+<a id="section-5-falling-transfer-costs-and-the-pressure-on-provider-margins"></a>
 
 ## 5. Falling transfer costs and the pressure on provider margins
 
@@ -148,6 +184,8 @@ A real assessment would also incorporate fixed technology costs, compliance pers
 
 Transparent pricing is a competitive consideration in itself. A customer should be able to compare the expected amount received, the quoted exchange rate, charges and timing. A headline fee discount may be outweighed by an unfavorable FX conversion. Customers' repeat usage is therefore a more meaningful indicator of service value than response to a one-off promotion.
 
+<a id="section-6-competition-benchmarking-across-financial-institutions-and-fintech-operators"></a>
+
 ## 6. Competition benchmarking across financial institutions and fintech operators
 
 Different participants operate at different points in the remittance value chain. Commercial banks can combine transfer services with accounts and foreign exchange capabilities. Specialized money transfer operators can draw on corridor networks and overseas sender relationships. Wallets can make receiving and subsequent spending convenient where appropriately licensed. Assisted distribution can serve customers who cannot or prefer not to transact digitally.
@@ -167,6 +205,8 @@ If you would like to explore corridor-level economics and competitive positionin
 
 **[Request the Vietnam Remittance and Money Transfer Market sample report](https://www.kenresearch.com/sample-report/vietnam-remittance-money-transfer-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for deeper segmentation and market methodology.
 
+<a id="section-7-what-opportunities-should-banks-and-payment-technology-providers-evaluate"></a>
+
 ## 7. What opportunities should banks and payment technology providers evaluate?
 
 Embedded payments can give providers access to customers through existing financial applications, employers and enterprise platforms. However, the payment relationship should be clearly defined. Responsibility for customer verification, data handling, liquidity, transfer execution and dispute resolution must be allocated among licensed partners.
@@ -178,6 +218,8 @@ For banks, an existing account relationship can lower some acquisition costs, bu
 The **[Ken Survey primary customer research team](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** can help assess customer preferences and transfer-provider selection. Businesses evaluating new corridors, partnerships or revenue models can **[speak with Ken Consulting's strategy experts](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to translate market intelligence into an appropriate market-entry plan.
 
 The enduring opportunity is to create a reliable service that customers repeatedly choose, rather than to maximize a one-time transfer count.
+
+<a id="section-frequently-asked-questions"></a>
 
 ## Frequently asked questions
 
@@ -209,18 +251,23 @@ The report estimates 61% in 2025 and projects 88% by 2031. Digital initiation an
 
 The report models average transfer costs at 5.3% in 2025 and 3.8% in 2031. Actual consumer costs depend on the amount, origin, destination, payment method and exchange-rate quotation.
 
+<a id="section-conclusion-sustainable-transaction-economics-will-define-the-next-growth-phase"></a>
+
 ## Conclusion: sustainable transaction economics will define the next growth phase
 
 The USD 28 billion projected market represents significant underlying transfer activity, not a USD 28 billion fee pool. Organizations that understand their customers, payment partners and net contribution per transaction will be better positioned to assess the forecast opportunity.
 
 **[Request the free Vietnam Remittance and Money Transfer Market sample from Ken Research](https://www.kenresearch.com/sample-report/vietnam-remittance-money-transfer-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying market research and segmentation.
 
+<a id="section-related-research"></a>
+
 ## Related research
 
 - [Vietnam Cards and Payments Market](../../../../reports/asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md)
 - [Vietnam Advertising Market](../../../../reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md)
 
-If you would like to assess commercial performance beyond the market forecast, **[request customized competition benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. For the full market research, **[Request the Vietnam Remittance and Money Transfer Market sample report](https://www.kenresearch.com/sample-report/vietnam-remittance-money-transfer-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
+
+<a id="section-source-and-interpretation-notes"></a>
 
 ## Source and interpretation notes
 

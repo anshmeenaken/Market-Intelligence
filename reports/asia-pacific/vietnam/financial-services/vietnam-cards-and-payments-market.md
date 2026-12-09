@@ -24,6 +24,8 @@ layout: "default"
 
 **Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-09
 
+<a id="section-executive-summary"></a>
+
 ## Executive summary
 
 Vietnam's payments industry is expanding rapidly, but a larger transaction value does not automatically translate into proportionate revenue for banks, wallets or payment processors. As account-to-account payments, QR acceptance and digital banking become more widely used, the commercial opportunity increasingly lies in active customers, reliable processing and merchant services.
@@ -33,6 +35,27 @@ The next leaders in this market will need to understand the economics of the ind
 According to the **[Vietnam Cards and Payments Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, the market was estimated at **USD 120.78 billion in 2025** and is projected to reach **USD 218.8 billion by 2031** at a published CAGR of **10.4%**. The 2026 forecast is USD 133.35 billion. The endpoint change is USD 98.02 billion in incremental annual market value, or 81.2% (calculated from rounded report values).
 
 The report covers its defined electronic payment rails and transaction value. It is not card issuer revenue, bank assets, the value of all cashless transactions in the economy or the number of unique cardholders.
+
+## Contents
+
+- [Executive summary](#section-executive-summary)
+- [Market size and annual forecast](#section-market-size-and-annual-forecast)
+- [Market structure and demand signals](#section-market-structure-and-demand-signals)
+- [Commercial implications and competitive priorities](#section-commercial-implications-and-competitive-priorities)
+- [1. Vietnam cards and payments market size: processed value is not provider revenue](#section-1-vietnam-cards-and-payments-market-size-processed-value-is-not-provider-revenue)
+- [2. NAPAS and the acceleration of Vietnam's electronic payment infrastructure](#section-2-napas-and-the-acceleration-of-vietnam-s-electronic-payment-infrastructure)
+- [3. Cards, QR payments, wallets and account-to-account transfers](#section-3-cards-qr-payments-wallets-and-account-to-account-transfers)
+- [4. Merchant acquisition: active acceptance matters more than installed acceptance](#section-4-merchant-acquisition-active-acceptance-matters-more-than-installed-acceptance)
+- [5. Payment monetization: why transaction growth can coexist with fee pressure](#section-5-payment-monetization-why-transaction-growth-can-coexist-with-fee-pressure)
+- [6. Operational reliability, security and consumer trust](#section-6-operational-reliability-security-and-consumer-trust)
+- [7. Competition benchmarking for banks, payment networks and fintech companies](#section-7-competition-benchmarking-for-banks-payment-networks-and-fintech-companies)
+- [8. Where should financial institutions invest in the next phase of growth?](#section-8-where-should-financial-institutions-invest-in-the-next-phase-of-growth)
+- [Frequently asked questions](#section-frequently-asked-questions)
+- [Conclusion: the next leaders will monetize reliable payment relationships](#section-conclusion-the-next-leaders-will-monetize-reliable-payment-relationships)
+- [Related research](#section-related-research)
+- [Source and interpretation notes](#section-source-and-interpretation-notes)
+
+<a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
 
@@ -55,9 +78,13 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 
 **[Request the Vietnam Cards and Payments Market sample report](https://www.kenresearch.com/sample-report/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore the report's full segmentation, methodology and competition analysis.
 
+<a id="section-market-structure-and-demand-signals"></a>
+
 ## Market structure and demand signals
 
 Ken Research models cards in circulation at 164 million in 2025 and 223 million in 2031. Account-to-account payments are identified as the fastest-growing segment, while NAPAS transaction volume expands from 11.82 billion to 29.4 billion.
+
+<a id="section-commercial-implications-and-competitive-priorities"></a>
 
 ## Commercial implications and competitive priorities
 
@@ -74,6 +101,8 @@ Segment merchant adoption by transaction frequency and ticket size. Recurring bi
 ### Risk and strategic differentiation
 
 Issuers should measure active cards and transactions per active account separately from cards issued. A growing installed base can include dormant instruments, so customer activation and retention matter more than simple issuance targets.
+
+<a id="section-1-vietnam-cards-and-payments-market-size-processed-value-is-not-provider-revenue"></a>
 
 ## 1. Vietnam cards and payments market size: processed value is not provider revenue
 
@@ -93,6 +122,8 @@ Similarly, cards in circulation should not be treated as unique cardholders, act
 
 The central implication is that growth in digital payment usage and infrastructure activity can substantially exceed growth in issued payment instruments. Providers should evaluate the economic contribution of active usage instead of treating issuance as an end in itself.
 
+<a id="section-2-napas-and-the-acceleration-of-vietnam-s-electronic-payment-infrastructure"></a>
+
 ## 2. NAPAS and the acceleration of Vietnam's electronic payment infrastructure
 
 The national payment switching and clearing infrastructure is an important part of the wider ecosystem. At its [2026 member institution conference](https://en.napas.com.vn/napas-member-institution-conference-2026-184261116092735769.htm), NAPAS reported that its system had processed 12.4 billion transactions through October 2026, nearly 32% above the same period in 2025.
@@ -104,6 +135,8 @@ The network's [2025 member organization conference disclosure](https://en.napas.
 For payment providers, rising network throughput creates both opportunity and operational requirements. A higher volume of transactions can improve the utilization of infrastructure, but reliable processing requires appropriate capacity planning, monitoring, security and exception management.
 
 Businesses should assess processing performance under periods of peak demand, rather than using only annual totals. Service availability, completion rates, reconciliation and timely handling of exceptions are central to the merchant and consumer experience.
+
+<a id="section-3-cards-qr-payments-wallets-and-account-to-account-transfers"></a>
 
 ## 3. Cards, QR payments, wallets and account-to-account transfers
 
@@ -123,6 +156,8 @@ The table provides a framework for comparing commercial roles rather than claimi
 
 Ken Research identifies account-to-account payments as an important fast-growing product segment. The opportunity for an individual provider depends on its licensed capabilities, partnerships and the use cases in which it can provide a better service.
 
+<a id="section-4-merchant-acquisition-active-acceptance-matters-more-than-installed-acceptance"></a>
+
 ## 4. Merchant acquisition: active acceptance matters more than installed acceptance
 
 A payment company can announce the onboarding of thousands of merchants without establishing whether those merchants are actually accepting transactions. Merchant activation is a distinct operating measure.
@@ -140,6 +175,8 @@ The **[Vietnam Advertising Market research](https://www.kenresearch.com/industry
 For more research-led insights into fintech, banking and payment infrastructure, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)**.
 
 ---
+
+<a id="section-5-payment-monetization-why-transaction-growth-can-coexist-with-fee-pressure"></a>
 
 ## 5. Payment monetization: why transaction growth can coexist with fee pressure
 
@@ -161,6 +198,8 @@ Payment companies should track net revenue and contribution by rail, customer ty
 
 For some organizations, merchant software or reconciliation services may create an additional source of value. Such services should be assessed separately from basic transaction processing and delivered with appropriate data protection and operational controls.
 
+<a id="section-6-operational-reliability-security-and-consumer-trust"></a>
+
 ## 6. Operational reliability, security and consumer trust
 
 A payments system handles transactions that may be financially important to customers and businesses. Reliability is therefore an essential commercial capability, not merely a technical specification.
@@ -170,6 +209,8 @@ A payment that appears successful on one interface but is not confirmed in a mer
 The objective is to evaluate service performance without compromising customer privacy or security. Payment providers need appropriate access controls, monitoring and procedures for handling sensitive financial information. A faster onboarding process should not be achieved by bypassing necessary safeguards.
 
 Cross-border payment integration introduces additional dependencies, including partner institutions, currency conversion and potentially different regulatory requirements. An expansion plan must identify the appropriate licensed roles and responsibilities before assuming that an existing domestic service can be replicated internationally.
+
+<a id="section-7-competition-benchmarking-for-banks-payment-networks-and-fintech-companies"></a>
 
 ## 7. Competition benchmarking for banks, payment networks and fintech companies
 
@@ -192,6 +233,8 @@ If you would like to explore merchant acceptance, payment pricing and competitor
 
 **[Request the Vietnam Cards and Payments Market sample report](https://www.kenresearch.com/sample-report/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore detailed market segmentation and the underlying forecast.
 
+<a id="section-8-where-should-financial-institutions-invest-in-the-next-phase-of-growth"></a>
+
 ## 8. Where should financial institutions invest in the next phase of growth?
 
 Issuing institutions can evaluate whether existing cardholders use their payment instruments regularly and why some customers prefer alternative methods. An activation strategy should focus on legitimate customer needs, transparent service terms and reliable performance rather than simply increasing the number of instruments issued.
@@ -203,6 +246,8 @@ Fintech companies considering new payment services should establish which partne
 **[Connect with Ken Survey's primary research experts](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to investigate merchant needs, payment preferences and service-switching behavior. Businesses assessing partnerships, market entry or payment monetization can **[speak with Ken Consulting's strategic growth advisory team](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to evaluate commercially viable opportunities.
 
 The next phase of growth should be evaluated through active usage, the reliability of payment relationships and retained economic value, not transaction scale alone.
+
+<a id="section-frequently-asked-questions"></a>
 
 ## Frequently asked questions
 
@@ -234,18 +279,23 @@ Convenient digital initiation, merchant acceptance and integrated bank applicati
 
 No. Payment principal, net provider revenue and contribution are distinct measures. Pricing, processing costs, partner arrangements and risk-related expenses determine the economic outcome.
 
+<a id="section-conclusion-the-next-leaders-will-monetize-reliable-payment-relationships"></a>
+
 ## Conclusion: the next leaders will monetize reliable payment relationships
 
 Vietnam's projected USD 218.8 billion cards and payments market reflects significant growth in electronic transaction activity. The commercial opportunity depends on serving active customers and merchants, managing operating costs and providing reliable, responsible payment services.
 
 **[Explore the Vietnam Cards and Payments Market research and request a sample report](https://www.kenresearch.com/sample-report/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the detailed market framework.
 
+<a id="section-related-research"></a>
+
 ## Related research
 
 - [Vietnam Remittance and Money Transfer Market](../../../../reports/asia-pacific/vietnam/financial-services/vietnam-remittance-money-transfer-market.md)
 - [Vietnam Advertising Market](../../../../reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md)
 
-If you would like to assess commercial performance beyond the market forecast, **[request customized competition benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. For the full market research, **[Request the Vietnam Cards and Payments Market sample report](https://www.kenresearch.com/sample-report/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
+
+<a id="section-source-and-interpretation-notes"></a>
 
 ## Source and interpretation notes
 

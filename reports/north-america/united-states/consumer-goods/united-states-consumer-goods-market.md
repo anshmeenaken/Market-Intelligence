@@ -25,6 +25,8 @@ report_code: "KR-RPT-V02-00551"
 
 **Research publisher:** Ken Research | **Market:** United States | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-09 | **Report code:** KR-RPT-V02-00551
 
+<a id="section-executive-summary"></a>
+
 ## Executive summary
 
 The United States consumer goods market is already measured in trillions of dollars. For most companies, the important question is not whether the market is large enough. It is which portions of that spending offer a commercially defensible opportunity once inflation, inventory, retailer economics and customer acquisition are taken into account.
@@ -34,6 +36,26 @@ The next phase of growth will involve both established retail channels and digit
 According to the **[United States Consumer Goods Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, the market was estimated at **USD 6.51 trillion in 2025** and is projected to reach **USD 8.28 trillion by 2031** at a published CAGR of **4.1%**. The 2026 forecast is USD 6.77 trillion. The endpoint change is USD 1.77 trillion in incremental annual market value, or 27.3% (calculated from rounded report values).
 
 The report encompasses durable and nondurable goods, including food, personal care, apparel, vehicles and electronics. This is a broad nominal goods valuation, not GDP, total household consumption including services or the revenue of a single retailer.
+
+## Contents
+
+- [Executive summary](#section-executive-summary)
+- [Market size and annual forecast](#section-market-size-and-annual-forecast)
+- [Market structure and demand signals](#section-market-structure-and-demand-signals)
+- [Commercial implications and competitive priorities](#section-commercial-implications-and-competitive-priorities)
+- [1. US consumer goods market size: nominal expenditure versus physical consumption](#section-1-us-consumer-goods-market-size-nominal-expenditure-versus-physical-consumption)
+- [2. What US retail e-commerce statistics reveal about digital distribution](#section-2-what-us-retail-e-commerce-statistics-reveal-about-digital-distribution)
+- [3. Durable and nondurable goods: demand cycles require different strategies](#section-3-durable-and-nondurable-goods-demand-cycles-require-different-strategies)
+- [4. Inflation, affordability and premiumization](#section-4-inflation-affordability-and-premiumization)
+- [5. Omnichannel retail economics and fulfillment productivity](#section-5-omnichannel-retail-economics-and-fulfillment-productivity)
+- [6. Private labels, national brands and competitive differentiation](#section-6-private-labels-national-brands-and-competitive-differentiation)
+- [7. Inventory, sourcing and capital allocation in a mature consumer market](#section-7-inventory-sourcing-and-capital-allocation-in-a-mature-consumer-market)
+- [Frequently asked questions](#section-frequently-asked-questions)
+- [Conclusion: commercial specificity matters in a trillion-dollar market](#section-conclusion-commercial-specificity-matters-in-a-trillion-dollar-market)
+- [Related research](#section-related-research)
+- [Source and interpretation notes](#section-source-and-interpretation-notes)
+
+<a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
 
@@ -56,9 +78,13 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 
 **[Request the United States Consumer Goods Market sample report](https://www.kenresearch.com/sample-report/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore the report's full segmentation, methodology and competition analysis.
 
+<a id="section-market-structure-and-demand-signals"></a>
+
 ## Market structure and demand signals
 
 The report identifies food and beverages as the largest segment and e-commerce marketplaces as the fastest-growing channel. Digital sales mix increases from 16.4% in 2025 to 20.3% in 2031. The report's nominal base case is USD 8.282 trillion in 2031.
+
+<a id="section-commercial-implications-and-competitive-priorities"></a>
 
 ## Commercial implications and competitive priorities
 
@@ -76,6 +102,8 @@ Evaluate omnichannel operations on total cost to serve. A sale moved from stores
 
 For durable goods, model replacement timing and sensitivity to financing conditions separately from recurring staples. Maintain category-specific inventory targets instead of treating the entire goods market as one demand cycle.
 
+<a id="section-1-us-consumer-goods-market-size-nominal-expenditure-versus-physical-consumption"></a>
+
 ## 1. US consumer goods market size: nominal expenditure versus physical consumption
 
 The **[United States Consumer Goods Market size and growth forecast](https://www.kenresearch.com/industry-reports/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** estimates USD 6.508 trillion in 2025 and projects approximately USD 8.282 trillion by 2031. The rounded endpoint change is USD 1.774 trillion, or approximately 27.3% of the base market.
@@ -92,6 +120,8 @@ The report's per-capita measure provides an additional way to interpret the fore
 
 For companies allocating growth capital, the critical distinction is the difference between market-wide expenditure growth and the sales they can realistically capture. Addressable demand depends on the specific category, customer, geography, price segment and distribution access.
 
+<a id="section-2-what-us-retail-e-commerce-statistics-reveal-about-digital-distribution"></a>
+
 ## 2. What US retail e-commerce statistics reveal about digital distribution
 
 The [US Census Bureau's March 10, 2026 release for fourth-quarter 2025 retail e-commerce](https://www2.census.gov/retail/releases/historical/ecomm/25q4.pdf) estimated full-year 2025 online retail sales at USD 1.2337 trillion, 5.4% above the previous year. E-commerce accounted for 16.4% of retail sales in that release.
@@ -103,6 +133,8 @@ Digital commerce has become a substantial distribution channel, but physical ret
 Using the report's modeled shares, digital goods sales within its own scope would be approximately USD 1.067 trillion in 2025 and USD 1.681 trillion in 2031. The difference is about USD 614 billion. These are derived scenario values from Ken Research's market denominator and are not the Census Bureau's observed retail e-commerce totals.
 
 This comparison demonstrates why precise scope is essential to market intelligence. An apparently similar percentage can produce materially different monetary estimates when applied to different definitions of total sales.
+
+<a id="section-3-durable-and-nondurable-goods-demand-cycles-require-different-strategies"></a>
 
 ## 3. Durable and nondurable goods: demand cycles require different strategies
 
@@ -121,6 +153,8 @@ These are conceptual distinctions, not universal rules for every product. A luxu
 
 Adjacent product-level research illustrates the importance of scope. The **[USA Deodorants Market forecast](https://www.kenresearch.com/industry-reports/usa-deodorants-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** examines a narrow recurring personal-care category within the broader goods ecosystem. Its unit volume and average selling price can inform product-specific decisions that the national aggregate cannot answer.
 
+<a id="section-4-inflation-affordability-and-premiumization"></a>
+
 ## 4. Inflation, affordability and premiumization
 
 A consumer goods company can report revenue growth even while selling fewer units. If prices rise faster than volume declines, nominal sales increase; if input costs rise at the same time, gross margin may nevertheless deteriorate.
@@ -130,6 +164,8 @@ Consider a hypothetical category with 100 units sold at USD 10, generating USD 1
 Businesses need to track mix-adjusted volume, realized selling price, promotional intensity and contribution. A premium product may gain share in a particular segment even as budget-constrained households switch to value alternatives. Both phenomena can occur within the same category and year.
 
 Price-tier analysis should therefore identify the customer needs fulfilled by each tier. A lower-priced product may compete on accessibility and predictable performance. A premium product may need to deliver substantiated additional functionality, quality or experience. Premiumization cannot be assumed simply because the national market forecast is positive.
+
+<a id="section-5-omnichannel-retail-economics-and-fulfillment-productivity"></a>
 
 ## 5. Omnichannel retail economics and fulfillment productivity
 
@@ -146,6 +182,8 @@ Retail media also creates additional opportunities and costs. Brands can use mar
 If you would like to discover more market intelligence across consumer products, retail and business strategy, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)**.
 
 ---
+
+<a id="section-6-private-labels-national-brands-and-competitive-differentiation"></a>
 
 ## 6. Private labels, national brands and competitive differentiation
 
@@ -168,6 +206,8 @@ Aggregate market size cannot establish the market share of a specific brand with
 
 **[Request the United States Consumer Goods Market sample report](https://www.kenresearch.com/sample-report/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying segmentation, market scope and forecast.
 
+<a id="section-7-inventory-sourcing-and-capital-allocation-in-a-mature-consumer-market"></a>
+
 ## 7. Inventory, sourcing and capital allocation in a mature consumer market
 
 The appropriate response to a growing national market is not necessarily an increase in inventory across every category. Inventory decisions should reflect turnover, replenishment lead time, uncertainty in demand, product obsolescence and the cost of stockouts.
@@ -181,6 +221,8 @@ For international suppliers, entering the United States requires realistic chann
 **[Connect with Ken Survey's primary research experts](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to investigate customer preferences, category behavior and willingness to pay. Businesses assessing US market entry, product expansion or channel strategy can **[speak with Ken Consulting's growth strategy team](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to develop an evidence-led decision framework.
 
 The strongest growth strategies will identify specific segments and distribution advantages rather than relying on a broad national expenditure forecast.
+
+<a id="section-frequently-asked-questions"></a>
 
 ## Frequently asked questions
 
@@ -212,18 +254,23 @@ The report estimates 65.3% in 2025. Nondurable categories have different purchas
 
 They should identify a specific product and price segment, validate customer demand, assess retailer and fulfillment economics and confirm regulatory requirements before treating the national market as addressable.
 
+<a id="section-conclusion-commercial-specificity-matters-in-a-trillion-dollar-market"></a>
+
 ## Conclusion: commercial specificity matters in a trillion-dollar market
 
 The forecast increase to USD 8.282 trillion provides a useful macro-level view of US consumer goods. For individual businesses, the decision depends on category economics, customer behavior, pricing and the ability to convert distribution access into durable contribution.
 
 **[Explore the United States Consumer Goods Market research and request a sample report](https://www.kenresearch.com/sample-report/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the detailed market framework.
 
+<a id="section-related-research"></a>
+
 ## Related research
 
 - [USA Deodorants Market](../../../../reports/north-america/united-states/consumer-goods/usa-deodorants-market.md)
 - [Vietnam Textile Market](../../../../reports/asia-pacific/vietnam/manufacturing/vietnam-textile-market.md)
 
-If you would like to assess commercial performance beyond the market forecast, **[request customized competition benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. For the full market research, **[Request the United States Consumer Goods Market sample report](https://www.kenresearch.com/sample-report/united-states-consumer-goods-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
+
+<a id="section-source-and-interpretation-notes"></a>
 
 ## Source and interpretation notes
 

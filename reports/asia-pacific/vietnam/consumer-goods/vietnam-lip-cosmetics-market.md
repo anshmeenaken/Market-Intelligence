@@ -26,6 +26,8 @@ report_code: "KR-RPT-V02-03210"
 
 **Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2032 | **Reviewed:** 2026-12-09 | **Edition:** August 2026 | **Report code:** KR-RPT-V02-03210
 
+<a id="section-executive-summary"></a>
+
 ## Executive summary
 
 Vietnam's lipstick market is not simply selling more color. It is approaching a moment when the economics of the individual product may matter more than the number of products sold. A brand that reaches new shoppers with inexpensive tint has a very different commercial proposition from one that persuades an existing customer to trade up to a treatment oil or a long-wear formulation.
@@ -35,6 +37,26 @@ That distinction is the central opportunity for beauty manufacturers, importers,
 According to the **[Vietnam Lip Cosmetics Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, the market was estimated at **USD 174 million in 2025** and is projected to reach **USD 335 million by 2032** at a published CAGR of **9.8%**. The 2026 forecast is USD 191 million. The endpoint change is USD 161 million in incremental annual market value, or 92.5% (calculated from rounded report values).
 
 The estimate covers lipstick, tint and stain, gloss and oil, and tinted or treatment balm sold in Vietnam. It is not the value of all cosmetics, imported merchandise or beauty marketplace GMV.
+
+## Contents
+
+- [Executive summary](#section-executive-summary)
+- [Market size and annual forecast](#section-market-size-and-annual-forecast)
+- [Market structure and demand signals](#section-market-structure-and-demand-signals)
+- [Commercial implications and competitive priorities](#section-commercial-implications-and-competitive-priorities)
+- [1. Vietnam lip makeup revenue: where does the incremental USD 161 million come from?](#section-1-vietnam-lip-makeup-revenue-where-does-the-incremental-usd-161-million-come-from)
+- [2. Vietnam lipstick imports and Korean beauty: why trade flows require careful interpretation](#section-2-vietnam-lipstick-imports-and-korean-beauty-why-trade-flows-require-careful-interpretation)
+- [3. Which beauty formats are likely to create differentiated value?](#section-3-which-beauty-formats-are-likely-to-create-differentiated-value)
+- [4. E-commerce, social commerce and the role of physical beauty stores](#section-4-e-commerce-social-commerce-and-the-role-of-physical-beauty-stores)
+- [5. Regional distribution: Ho Chi Minh City, Hanoi and provincial expansion](#section-5-regional-distribution-ho-chi-minh-city-hanoi-and-provincial-expansion)
+- [6. Competition benchmarking and the operating model behind market share](#section-6-competition-benchmarking-and-the-operating-model-behind-market-share)
+- [7. Market entry priorities and what companies should validate first](#section-7-market-entry-priorities-and-what-companies-should-validate-first)
+- [Frequently asked questions](#section-frequently-asked-questions)
+- [Conclusion: from product penetration to value per customer](#section-conclusion-from-product-penetration-to-value-per-customer)
+- [Related research](#section-related-research)
+- [Source and interpretation notes](#section-source-and-interpretation-notes)
+
+<a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
 
@@ -58,9 +80,13 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 
 **[Explore the latest Vietnam Lip Cosmetics Market report and its sample options](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore the report's full segmentation, methodology and competition analysis.
 
+<a id="section-market-structure-and-demand-signals"></a>
+
 ## Market structure and demand signals
 
 Lipstick is the established leading product category, while tint and stain are identified as the faster-growing format. The report estimates a 38% online share in 2025 and a 39% sales concentration in Ho Chi Minh City and Southeast Vietnam. These are category estimates, not figures for the broader beauty industry.
+
+<a id="section-commercial-implications-and-competitive-priorities"></a>
 
 ## Commercial implications and competitive priorities
 
@@ -78,6 +104,8 @@ Digital demonstrations can reduce uncertainty about color and texture, but shade
 
 For importers, landed cost and authorization matter alongside consumer demand. Compare contribution per SKU after duties, freight, currency movement and inventory write-offs before committing to large launch orders.
 
+<a id="section-1-vietnam-lip-makeup-revenue-where-does-the-incremental-usd-161-million-come-from"></a>
+
 ## 1. Vietnam lip makeup revenue: where does the incremental USD 161 million come from?
 
 The published volume series implies 54.4% unit growth between 2025 and 2032, against approximately 92.5% value growth. The implied average retail selling price increases from USD 9.02 to USD 11.24, or roughly 24.6%. These figures should be read together. A simplified decomposition using rounded units and selling prices illustrates the mechanism:
@@ -93,6 +121,8 @@ This is arithmetic based on the published operating indicators, not a proprietar
 
 Revenue management should begin with comparable pack sizes, actual selling prices and the mix of units sold by price tier. A promotional campaign that sells more premium-priced products at a deep discount may increase apparent penetration but reduce the net margin available to finance the next launch. The most informative metric is realized contribution by product and channel after discounts, returns, fulfillment and retailer deductions.
 
+<a id="section-2-vietnam-lipstick-imports-and-korean-beauty-why-trade-flows-require-careful-interpretation"></a>
+
 ## 2. Vietnam lipstick imports and Korean beauty: why trade flows require careful interpretation
 
 The popularity of Korean makeup is an important reference point, but it is not evidence that every Korean formulation will find a profitable audience in Vietnam. The [World Bank WITS 2024 exporter-reported trade series](https://wits.worldbank.org/trade/comtrade/en/country/KOR/year/2024/tradeflow/Exports/partner/ALL/product/330410) records South Korean exports to Vietnam of approximately USD 48.78 million and 552,833 kg of HS 330410 lip makeup preparations. The corresponding [2025 WITS series](https://wits.worldbank.org/trade/comtrade/en/country/KOR/year/2025/tradeflow/Exports/partner/ALL/product/330410) records USD 40.74 million and 526,401 kg.
@@ -107,6 +137,8 @@ Export value declined approximately 16.5%, while shipped weight declined approxi
 
 For an importer, the comparison raises questions about inventory turnover and the economics of the assortment. A distributor may have accumulated inventory after a launch, changed its sourcing mix or shifted between lower-priced tints and premium lipstick. Trade data can identify a change worth investigating; interviews with distributors and authorized retail channels are required to establish its commercial cause.
 
+<a id="section-3-which-beauty-formats-are-likely-to-create-differentiated-value"></a>
+
 ## 3. Which beauty formats are likely to create differentiated value?
 
 Lipstick competes on pigmentation, finish, wear, texture and shade selection. Tint and stain can compete on different use occasions: lightweight daily application, layered color and convenient reapplication. Gloss and oils can appeal to consumers interested in comfort and shine. These are distinct product jobs, so an assortment should not be built around an undifferentiated list of colors.
@@ -118,6 +150,8 @@ Product testing should record the wear experience of comparable formulations und
 Portfolio architecture is a second source of value. A small set of well-supported shades can be easier to replenish than a broad range with weak demand for many individual variants. Limited releases should have explicit success criteria and should not automatically become permanent stock. A base assortment of proven shades provides the foundation on which experimental launches can be evaluated.
 
 Explore the **[Vietnam cosmetics market and beauty product segmentation](https://www.kenresearch.com/industry-reports/vietnam-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the broader category context, and the **[Vietnam liquid makeup market](https://www.kenresearch.com/vietnam-liquid-makeup-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for adjacent formats. These markets overlap in consumer use but should not be added to the lip category valuation without checking scope.
+
+<a id="section-4-e-commerce-social-commerce-and-the-role-of-physical-beauty-stores"></a>
 
 ## 4. E-commerce, social commerce and the role of physical beauty stores
 
@@ -137,6 +171,8 @@ For more research-led insights into beauty, consumer markets and emerging commer
 
 ---
 
+<a id="section-5-regional-distribution-ho-chi-minh-city-hanoi-and-provincial-expansion"></a>
+
 ## 5. Regional distribution: Ho Chi Minh City, Hanoi and provincial expansion
 
 The estimated Southeast Vietnam and Ho Chi Minh City share of 39% implies approximately USD 67.9 million of category sales in 2025. The remainder of the country therefore represents a meaningful combined opportunity, even though the exact economics of individual provinces are not disclosed in the accessible report.
@@ -144,6 +180,8 @@ The estimated Southeast Vietnam and Ho Chi Minh City share of 39% implies approx
 Launching in Ho Chi Minh City can provide access to brand partners, specialist stores, fulfillment networks and customer feedback. Hanoi provides a second large commercial cluster with different retail relationships and logistics requirements. Distribution in other provinces should be based on demonstrated demand, serviceable delivery economics and authorized reseller availability rather than assumed uniform adoption.
 
 A staged launch can test a core assortment in a few carefully chosen channels, then extend distribution after reviewing repeat purchases and retailer sell-through. This reduces the risk of interpreting initial shipment volume as final consumer demand. Brands should ask distributors to report inventory age, stockouts and realized prices alongside orders. A provincial strategy can be profitable without duplicating the cost structure of a large-city flagship store.
+
+<a id="section-6-competition-benchmarking-and-the-operating-model-behind-market-share"></a>
 
 ## 6. Competition benchmarking and the operating model behind market share
 
@@ -164,6 +202,8 @@ If you would like to explore competitive positioning, assortment economics and p
 
 For report scope, the original dataset and sample availability, **[explore the Vietnam Lip Cosmetics Market report](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
 
+<a id="section-7-market-entry-priorities-and-what-companies-should-validate-first"></a>
+
 ## 7. Market entry priorities and what companies should validate first
 
 The most useful launch research tests assumptions in the order in which they affect commercial viability. First establish the customer segment and unmet product need; then validate acceptable price, authorized supply, product compliance and channel economics. A promising market size cannot compensate for an assortment with the wrong shade range or a distribution partner unable to replenish it.
@@ -173,6 +213,8 @@ A brand should build a decision model with explicit assumptions for unit sales, 
 The **[Ken Survey primary consumer research team](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** can help investigate shade preferences, purchasing occasions, brand switching and willingness to pay. For businesses evaluating market entry, **[speak with Ken Consulting's growth strategy experts](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** about channel selection, partner assessment and launch sequencing.
 
 A successful strategy is not necessarily the one with the broadest assortment or the highest social-media reach. It is the one that converts consumer trust into recurring, economically sustainable purchases.
+
+<a id="section-frequently-asked-questions"></a>
 
 ## Frequently asked questions
 
@@ -204,18 +246,23 @@ At an estimated 38% of the USD 174 million base market, the implied 2025 online 
 
 **[Explore Ken Research's Vietnam lip cosmetics market intelligence](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the latest edition and available sample options. The direct sample form has not been confirmed.
 
+<a id="section-conclusion-from-product-penetration-to-value-per-customer"></a>
+
 ## Conclusion: from product penetration to value per customer
 
 Vietnam's lip cosmetics market offers nearly twice the 2025 annual retail value by 2032 under Ken Research's forecast. The opportunity lies in the interaction of repeat demand, product mix, authentic distribution and effective commercial execution. Businesses should validate the specific segment they can serve profitably rather than assuming the headline market growth will translate automatically into revenue.
 
 **[Explore the full Vietnam lip cosmetics research and sample options](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for detailed market analysis.
 
+<a id="section-related-research"></a>
+
 ## Related research
 
 - [Vietnam Advertising Market](../../../../reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md)
 - [Vietnam Soft Drinks Market](../../../../reports/asia-pacific/vietnam/food-beverages/vietnam-soft-drinks-market.md)
 
-If you would like to assess commercial performance beyond the market forecast, **[request customized competition benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. For the full market research, **[Explore the latest Vietnam Lip Cosmetics Market report and its sample options](https://www.kenresearch.com/industry-reports/vietnam-lip-cosmetics-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
+
+<a id="section-source-and-interpretation-notes"></a>
 
 ## Source and interpretation notes
 

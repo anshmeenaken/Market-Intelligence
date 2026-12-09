@@ -26,6 +26,8 @@ report_code: "KR-RPT-V02-00335"
 
 **Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-09 | **Edition:** July 2026 | **Report code:** KR-RPT-V02-00335
 
+<a id="section-executive-summary"></a>
+
 ## Executive summary
 
 Vietnam's beverage market is approaching a point where the next billion dollars of sales cannot be explained simply by drinking more soft drinks. The commercial challenge is selling the right mix of beverages through the right channels while adapting to a new tax environment and growing competition for shelf space.
@@ -35,6 +37,26 @@ For beverage manufacturers, ingredient suppliers, distributors and investors, li
 According to the **[Vietnam Soft Drinks Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, the market was estimated at **USD 5.63 billion in 2025** and is projected to reach **USD 8.36 billion by 2031** at a published CAGR of **6.8%**. The 2026 forecast is USD 6.06 billion. The endpoint change is USD 2.73 billion in incremental annual market value, or 48.5% (calculated from rounded report values).
 
 The report's soft-drinks category is a defined beverage market; its 5.10 billion-liter 2025 volume should not be equated with the wider non-alcoholic beverage universe.
+
+## Contents
+
+- [Executive summary](#section-executive-summary)
+- [Market size and annual forecast](#section-market-size-and-annual-forecast)
+- [Market structure and demand signals](#section-market-structure-and-demand-signals)
+- [Commercial implications and competitive priorities](#section-commercial-implications-and-competitive-priorities)
+- [1. Vietnam soft drinks consumption and the changing value per liter](#section-1-vietnam-soft-drinks-consumption-and-the-changing-value-per-liter)
+- [2. How the soft drinks tax changes portfolio decisions in Vietnam](#section-2-how-the-soft-drinks-tax-changes-portfolio-decisions-in-vietnam)
+- [3. Ready-to-drink tea, bottled water and carbonated drinks are different businesses](#section-3-ready-to-drink-tea-bottled-water-and-carbonated-drinks-are-different-businesses)
+- [4. Traditional trade, modern retail and online beverage distribution](#section-4-traditional-trade-modern-retail-and-online-beverage-distribution)
+- [5. Revenue growth management: connecting pack, price and channel](#section-5-revenue-growth-management-connecting-pack-price-and-channel)
+- [6. Competition benchmarking in the Vietnamese beverage market](#section-6-competition-benchmarking-in-the-vietnamese-beverage-market)
+- [7. Strategic growth opportunities for manufacturers and distributors](#section-7-strategic-growth-opportunities-for-manufacturers-and-distributors)
+- [Frequently asked questions](#section-frequently-asked-questions)
+- [Conclusion: more value per liter, not just more liters](#section-conclusion-more-value-per-liter-not-just-more-liters)
+- [Related research](#section-related-research)
+- [Source and interpretation notes](#section-source-and-interpretation-notes)
+
+<a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
 
@@ -57,9 +79,13 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 
 **[Request the Vietnam Soft Drinks Market sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore the report's full segmentation, methodology and competition analysis.
 
+<a id="section-market-structure-and-demand-signals"></a>
+
 ## Market structure and demand signals
 
 The report identifies ready-to-drink tea as the leading product category, bottled water as the fastest-growing product segment and Southeast Vietnam as the leading region. Its average selling price rises from USD 1.104 per liter in 2025 to USD 1.278 in 2031.
+
+<a id="section-commercial-implications-and-competitive-priorities"></a>
 
 ## Commercial implications and competitive priorities
 
@@ -77,6 +103,8 @@ Build a scenario model for changes in sugar content, tax exposure and customer w
 
 Separate channel expansion from distribution productivity. A new retail listing adds potential reach; sustained shelf availability and inventory rotation determine whether it creates incremental demand.
 
+<a id="section-1-vietnam-soft-drinks-consumption-and-the-changing-value-per-liter"></a>
+
 ## 1. Vietnam soft drinks consumption and the changing value per liter
 
 The annual data illustrate an important distinction. Between 2025 and 2031, market value increases from USD 5.63 billion to USD 8.36 billion, approximately 48.5%. Physical volume is modeled to increase from 5.10 billion to 6.54 billion liters, approximately 28.2%. The implied blended retail selling price rises from USD 1.104 to approximately USD 1.278 per liter, or 15.8%.
@@ -93,6 +121,8 @@ Using the published rounded inputs, additional volume of 1.44 billion liters at 
 
 The implications for a beverage business are significant. A low-price product may contribute considerable volume but require frequent replenishment and more working capital. A higher-value product may generate more revenue per liter but have weaker outlet coverage or slower repeat consumption. Both should be evaluated on contribution after packaging, ingredients, delivery, retailer terms and promotion.
 
+<a id="section-2-how-the-soft-drinks-tax-changes-portfolio-decisions-in-vietnam"></a>
+
 ## 2. How the soft drinks tax changes portfolio decisions in Vietnam
 
 Vietnam's amended special consumption tax framework introduces a new tax for qualifying beverages with sugar content above five grams per 100 milliliters. [VOV's coverage of the National Assembly's amended law](https://english.vov.vn/en/politics/domestic/national-assembly-passes-amended-law-on-special-consumption-tax-post1207156.vov) identifies the scheduled rates of 8% from January 2027 and 10% from January 2028. Product classification and statutory exceptions matter; manufacturers should obtain product-specific legal and tax advice.
@@ -104,6 +134,8 @@ Consider a hypothetical SKU whose taxable base is USD 0.50. If it is subject to 
 The manufacturer needs to model the effect at each stage of distribution. A retail price adjustment can change demand, retailer margin and competitiveness against substitutes. Reformulation can change ingredient cost, manufacturing requirements and perceived taste. A controlled product test can measure whether consumers continue to purchase a new formulation once its novelty has passed.
 
 The relevant strategic question is not merely which products avoid a particular threshold. It is which compliant products can satisfy consumer demand and maintain acceptable unit economics across foreseeable changes in costs and pricing.
+
+<a id="section-3-ready-to-drink-tea-bottled-water-and-carbonated-drinks-are-different-businesses"></a>
 
 ## 3. Ready-to-drink tea, bottled water and carbonated drinks are different businesses
 
@@ -122,6 +154,8 @@ Functional drinks require particular attention to formulation, substantiated cla
 
 Category comparisons should use the same measurement period and valuation basis. A supplier selling beverages at the factory gate cannot compare its wholesale sales directly with estimated consumer retail spending without accounting for the difference in value-chain scope.
 
+<a id="section-4-traditional-trade-modern-retail-and-online-beverage-distribution"></a>
+
 ## 4. Traditional trade, modern retail and online beverage distribution
 
 The report estimates a modern channel share of 40% in 2025. The remaining market should not be dismissed simply because modern stores and digital channels have more visible data. Independent outlets can provide access to routine neighborhood purchases and local consumption occasions.
@@ -138,6 +172,8 @@ To keep discovering research-led perspectives on Vietnam's consumer markets, **[
 
 ---
 
+<a id="section-5-revenue-growth-management-connecting-pack-price-and-channel"></a>
+
 ## 5. Revenue growth management: connecting pack, price and channel
 
 One of the most common commercial mistakes in beverage portfolio planning is comparing packs solely on the percentage gross margin. Contribution per liter, per case, per delivery and per unit of shelf space can lead to very different decisions.
@@ -153,6 +189,8 @@ A useful revenue management model should include:
 - Repeat purchase and substitution between products.
 
 The objective is to distinguish genuine incremental demand from a transfer between existing SKUs. If a discounted multipack causes customers to buy less of the standard single-pack format, the gross increase in multipack volume is not the same as total category growth.
+
+<a id="section-6-competition-benchmarking-in-the-vietnamese-beverage-market"></a>
 
 ## 6. Competition benchmarking in the Vietnamese beverage market
 
@@ -173,6 +211,8 @@ If you would like to explore competitor distribution networks, price positioning
 
 **[Request the Vietnam Soft Drinks Market sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying market forecast and segmentation.
 
+<a id="section-7-strategic-growth-opportunities-for-manufacturers-and-distributors"></a>
+
 ## 7. Strategic growth opportunities for manufacturers and distributors
 
 A manufacturer deciding whether to expand capacity should establish how much demand is genuinely incremental and whether existing bottling, filling and packaging assets can serve it. A broad market forecast is not an order book. Capacity planning should incorporate utilization, changeovers, regional demand, contractual commitments and the cost of handling seasonal peaks.
@@ -182,6 +222,8 @@ A distributor should establish a commercially coherent portfolio rather than acc
 Consumer research can identify differences in price sensitivity and taste across consumption occasions. Product trials should distinguish stated preference from actual repeat consumption. **[Connect with Ken Survey's primary research experts](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for tailored preference, purchase behavior and price testing. Businesses evaluating capacity, partnerships or market entry can **[speak with Ken Consulting's strategic growth advisory team](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to assess commercially viable routes to market.
 
 The best commercial response to a changing beverage market is not necessarily the greatest number of new SKUs. It is a portfolio that can consistently deliver consumer value at a viable cost.
+
+<a id="section-frequently-asked-questions"></a>
 
 ## Frequently asked questions
 
@@ -213,18 +255,23 @@ The report models USD 1.104 per liter in 2025 and USD 1.278 per liter by 2031. A
 
 The forecast combines higher physical consumption with increasing blended selling prices. Mix, price and product differentiation contribute to the projected value increase.
 
+<a id="section-conclusion-more-value-per-liter-not-just-more-liters"></a>
+
 ## Conclusion: more value per liter, not just more liters
 
 The forecast USD 8.36 billion Vietnam soft drinks market presents a substantial opportunity, but portfolio choices, regulatory preparation and route economics will determine how individual manufacturers participate in that growth.
 
 **[Explore the Vietnam Soft Drinks Market forecast and request a sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for a deeper view of the underlying research.
 
+<a id="section-related-research"></a>
+
 ## Related research
 
 - [Vietnam Baby Food and Infant Care Market](../../../../reports/asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md)
 - [Vietnam Advertising Market](../../../../reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md)
 
-If you would like to assess commercial performance beyond the market forecast, **[request customized competition benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. For the full market research, **[Request the Vietnam Soft Drinks Market sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
+
+<a id="section-source-and-interpretation-notes"></a>
 
 ## Source and interpretation notes
 
