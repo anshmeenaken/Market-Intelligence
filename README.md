@@ -7,7 +7,18 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 ## Research directory
 
 <!-- catalog:start -->
-No market briefings have been published in this repository yet.
+| Market research | Geography | Industry | Forecast horizon |
+| --- | --- | --- | --- |
+| [Vietnam Lip Cosmetics Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-lip-cosmetics-market.md) | Vietnam | Consumer Goods and Personal Care | 2032 |
+| [Vietnam Remittance and Money Transfer Market](reports/asia-pacific/vietnam/financial-services/vietnam-remittance-money-transfer-market.md) | Vietnam | Financial Services | 2031 |
+| [Vietnam Soft Drinks Market](reports/asia-pacific/vietnam/food-beverages/vietnam-soft-drinks-market.md) | Vietnam | Food and Beverages | 2031 |
+| [Vietnam Textile Market](reports/asia-pacific/vietnam/manufacturing/vietnam-textile-market.md) | Vietnam | Manufacturing and Textiles | 2031 |
+| [USA Deodorants Market](reports/north-america/united-states/consumer-goods/usa-deodorants-market.md) | United States | Consumer Goods and Personal Care | 2031 |
+| [United States Consumer Goods Market](reports/north-america/united-states/consumer-goods/united-states-consumer-goods-market.md) | United States | Consumer Goods and Retail | 2031 |
+| [Vietnam Advertising Market](reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md) | Vietnam | Media and Advertising | 2031 |
+| [Vietnam Baby Food and Infant Care Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md) | Vietnam | Consumer Goods and Infant Care | 2031 |
+| [Vietnam Biotech Market](reports/asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
+| [Vietnam Cards and Payments Market](reports/asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

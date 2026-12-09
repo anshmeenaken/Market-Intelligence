@@ -1,7 +1,18 @@
 # Market research archive
 
-Browse published briefings by region, geography and industry. Each briefing identifies its original research source, market definition, measurement unit and forecast period.
+Browse published market research by region, geography and industry. Figures are attributed to the original research reports; forecasts are not observed outcomes.
 
-No reports have been published here yet. See the [main catalogue](../README.md) and [machine-readable registry](../index.json).
+| Market research | Geography | Industry | Forecast horizon |
+| --- | --- | --- | --- |
+| [Vietnam Lip Cosmetics Market](asia-pacific/vietnam/consumer-goods/vietnam-lip-cosmetics-market.md) | Vietnam | Consumer Goods and Personal Care | 2032 |
+| [Vietnam Remittance and Money Transfer Market](asia-pacific/vietnam/financial-services/vietnam-remittance-money-transfer-market.md) | Vietnam | Financial Services | 2031 |
+| [Vietnam Soft Drinks Market](asia-pacific/vietnam/food-beverages/vietnam-soft-drinks-market.md) | Vietnam | Food and Beverages | 2031 |
+| [Vietnam Textile Market](asia-pacific/vietnam/manufacturing/vietnam-textile-market.md) | Vietnam | Manufacturing and Textiles | 2031 |
+| [USA Deodorants Market](north-america/united-states/consumer-goods/usa-deodorants-market.md) | United States | Consumer Goods and Personal Care | 2031 |
+| [United States Consumer Goods Market](north-america/united-states/consumer-goods/united-states-consumer-goods-market.md) | United States | Consumer Goods and Retail | 2031 |
+| [Vietnam Advertising Market](asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md) | Vietnam | Media and Advertising | 2031 |
+| [Vietnam Baby Food and Infant Care Market](asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md) | Vietnam | Consumer Goods and Infant Care | 2031 |
+| [Vietnam Biotech Market](asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
+| [Vietnam Cards and Payments Market](asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
 
-New reports follow the [publishing standard](../PUBLISHING.md).
+See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
