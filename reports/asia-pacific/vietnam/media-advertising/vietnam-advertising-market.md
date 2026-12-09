@@ -27,8 +27,6 @@ report_code: "KR-RPT-V02-00682"
 
 ## Executive summary
 
-Vietnam's advertising industry is approaching a turning point: almost all of its incremental projected revenue could come from digital channels. For advertisers, agencies and media businesses, the real question is whether a growing pool of digital expenditure produces additional customer value or merely reallocates existing budgets. The difference will determine which business models can sustain margins as competition intensifies.
-
 Vietnam's advertising industry is moving from a business built around access to audiences toward one built around proving commercial outcomes. The next growth opportunity will not be captured simply by buying more impressions. It will depend on how well advertisers, agencies, platforms and media owners can connect creative work, distribution, measurement and commerce.
 
 This distinction is increasingly important because digital inventory is expanding while the commercial value of an impression can vary enormously. A growing advertising market provides additional spending opportunities, but it does not guarantee that every agency or advertiser can convert that spending into sustainable returns.
@@ -183,105 +181,6 @@ Advertisers should develop a measurement strategy before a major campaign begins
 
 The most valuable capability is not necessarily the ability to buy media at greater scale. It is the ability to connect the client's actual objective with trustworthy creative execution and defensible measurement.
 
-## 1. Where will the additional USD 1.7 billion in Vietnam advertising revenue come from?
-
-The most important feature of the forecast is not the expansion of the total market but its changing composition. Applying the report's digital share estimates to the annual market values reveals how strongly the incremental opportunity is concentrated in digital inventory and services.
-
-| Market component | 2025 estimate (USD million) | 2031 forecast (USD million) | Increment (USD million) |
-| --- | ---: | ---: | ---: |
-| Digital advertising | 1,830.0 | 3,562.5 | 1,732.5 |
-| Remaining advertising | 1,220.0 | 1,187.5 | -32.5 |
-| Total market | 3,050.0 | 4,750.0 | 1,700.0 |
-
-These are derived figures, using Ken Research's 60% and 75% share estimates. They imply digital revenue growth of approximately 94.7%, alongside a modest 2.7% decline in the combined remaining channels. The latter does not establish that every traditional format will shrink: a particular outdoor network or television property may perform differently from its category.
-
-The forecast suggests that an advertiser moving money from an offline channel into a digital one should not be counted as an entirely new source of advertising expenditure. For a publisher, a transfer of budget away from an existing media product can offset growth in a new one. A group operating several media assets needs to assess the net effect across its portfolio.
-
-This distinction is particularly relevant to agencies and investors evaluating revenue growth. An acquisition of a specialist digital agency could improve access to expanding demand, but its commercial attractiveness will depend on retained fees, recurring accounts and its ability to keep clients as platforms change. A growing segment is not sufficient evidence of attractive unit economics.
-
-## 2. Vietnam digital advertising, internet audiences and search economics
-
-The research estimates 85.6 million internet users in 2025 and 96.8 million by 2031. The increase is about 13.1%, substantially lower than the expected increase in digital advertising value. This creates a useful distinction between reaching new connected users and generating more economic value from an existing connected audience.
-
-A search campaign reaches a person expressing a particular need, whereas a social or video campaign may influence the consideration that precedes a search. Neither channel can be assessed in isolation when the same person moves between them before buying. Search demand can also reflect brand familiarity built elsewhere.
-
-Consider two hypothetical campaigns with the same budget. One acquires customers who were already intending to purchase a brand's products. The second reaches customers who otherwise would have selected a competing product. The first campaign can report excellent conversion rates even though the second creates greater incremental revenue. Proper evaluation requires an estimate of what would have happened without the campaign.
-
-A useful commercial dashboard therefore includes qualified visits, new-to-brand sales where measurable, gross profit on acquired orders and repeat purchasing. It distinguishes a lead that meets the advertiser's eligibility requirements from a form submission that has no prospect of conversion. For a business-to-business advertiser, the proportion of leads that progresses to an actual sales opportunity can matter much more than cost per click.
-
-This also changes how agencies should structure measurement engagements. A retailer may require store-level sales lift, a financial institution may measure qualified applications and an industrial supplier may track pipeline contribution over several months. The **[Vietnam Advertising Market size, channel mix and competitive landscape](https://www.kenresearch.com/industry-reports/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** provides the industry context; customer-level evidence is required to validate an individual campaign.
-
-## 3. Creator marketing and Vietnam's 2026 advertising regulatory environment
-
-Vietnam's amended Advertising Law, Law 75/2025/QH15, took effect on January 1, 2026. The [published legislative text](https://thuvienphapluat.vn/van-ban/EN/Thuong-mai/Law-75-2025-QH15-amendments-to-certain-Articles-of-the-Law-on-Advertising/671036/tieng-anh.aspx) explicitly addresses people who communicate advertising messages, including online promotional activity, and cross-border advertising services. The implementing Decree 342/2025/ND-CP took effect on February 15, 2026.
-
-The commercial implication is that creator selection cannot be treated as an audience-reach decision alone. Advertisers must establish an appropriate review and documentation process, especially for regulated product categories. Legal responsibilities depend on the role of the participant and the product being advertised; local counsel should verify specific campaign requirements.
-
-An agency assessing creator partnerships should consider audience relevance, historic content quality, verifiable campaign claims and the ability to maintain consistent disclosures. Contracts need to address deliverables, authorized usage rights, review procedures and how incorrect content will be corrected. An audience with a high follower count but a weak fit with the product may generate substantial attention without meaningful commercial returns.
-
-Creator economics also involve production and distribution rights. A piece of content intended for a single post may have a different cost from content licensed for reuse across an advertiser's own channels. Pricing those rights separately enables a more consistent comparison between creators, production studios and conventional media buying.
-
-These changes create a potential opportunity for agencies with dependable campaign governance. The service they sell is not simply access to influencers: it includes the ability to plan, measure and document a campaign in a way that supports both the advertiser's objectives and the applicable rules.
-
-## 4. Retail media and the connection between advertising and commerce
-
-Retail media allows an advertiser to reach a customer within or near a purchasing environment. Sponsored product placements, marketplace search results and advertising across a retailer's owned channels can offer closer proximity to a transaction than general awareness media. However, proximity alone does not prove that advertising caused the purchase.
-
-For example, a sponsored listing shown to an existing loyal customer may redirect a sale from an organic listing without adding any category demand. A retailer can still earn advertising revenue from this placement, but the brand must distinguish the retailer's monetization objective from its own need for profitable incremental sales.
-
-Retail media networks should establish common definitions for impressions, product-page visits, completed purchases, returned orders and attributed sales. Advertisers should also be able to understand the attribution period. A purchase occurring immediately after a click and a purchase occurring weeks after a view should not be compared without context.
-
-The broader shift towards digital commerce creates different opportunities by sector. A cosmetics brand may need to connect product demonstrations to authorized purchase channels, while beverage companies need geographic availability and stock management. Financial services require separate checks on suitability, customer eligibility and regulatory compliance. Advertising performance depends on the quality of these operational systems as well as the campaign itself.
-
-For complementary sector intelligence, review the **[Vietnam Soft Drinks Market analysis](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** and **[Vietnam Cards and Payments Market forecast](https://www.kenresearch.com/industry-reports/vietnam-cards-and-payments-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**. They provide context for advertiser demand and transaction infrastructure, rather than additional advertising revenue to include in the market total.
-
----
-
-Interested in the changing economics of digital commerce, media and customer acquisition? **[Add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)** to discover our latest market research and industry perspectives.
-
----
-
-## 5. Traditional media, out-of-home and the role of metropolitan clusters
-
-Digital expansion does not remove the need for broad-reach media. Television, outdoor displays and other offline formats can still be relevant for audiences that are difficult to reach efficiently through performance advertising alone. Their role should be assessed by campaign objective, geographic coverage and incremental audience rather than by comparing impressions without adjustment.
-
-Hanoi and Ho Chi Minh City are important centers for agency operations, national advertisers and premium inventory. However, a media plan concentrated solely on these locations may not match the distribution network of a nationwide consumer business. Regional campaigns must consider the actual availability of the advertised product. Generating demand where the brand has no retail coverage can produce wasted acquisition expenditure.
-
-Out-of-home advertising is particularly dependent on location quality. A location may deliver large traffic counts but limited visibility or poor relevance to a target customer. Evaluation should distinguish potential passing traffic from meaningful exposure and avoid claiming precise conversion results without evidence.
-
-A combined approach can use offline media to establish a consistent brand message and digital channels to capture demand, provide product information and support purchasing. The relevant comparison is the incremental value of the combination versus either channel on its own. For a regional retailer, a controlled campaign across comparable store clusters can provide stronger evidence than a national correlation between spending and sales.
-
-## 6. Competition benchmarking: comparing agencies, platforms and publishers
-
-Ken Research identifies a competitive universe that includes major international agency networks and local specialist providers. The businesses are not interchangeable. A media agency may generate fee income from managing campaigns, a platform may earn advertising revenue from inventory it controls and a production studio may earn project-based fees.
-
-| Competitive dimension | What decision-makers should compare |
-| --- | --- |
-| Client relationships | Contract duration, repeat engagements and concentration |
-| Revenue quality | Retained service fees versus media expenditure passing through accounts |
-| Media effectiveness | Incremental outcomes, measurement quality and comparable campaign scope |
-| Operational efficiency | Project contribution, staff utilization and production costs |
-| Technology | Data integration, reporting reliability and privacy governance |
-| Compliance | Review documentation, creator disclosures and claim substantiation |
-
-Illustrative agency economics explain why this matters. Suppose two agencies manage USD 10 million in annual media budgets each. The first earns USD 1 million in retained fees and incurs USD 700,000 in direct delivery costs. The second earns USD 800,000 in fees and incurs USD 400,000 in direct delivery costs. Their contributions are USD 300,000 and USD 400,000 respectively, before overheads. Identical managed spend does not mean identical commercial performance.
-
-The numbers are hypothetical, not actual company disclosures. They illustrate why a potential acquisition or agency selection needs comparable economic metrics and a clear distinction between gross billing and net revenue.
-
-If you would like to explore local agency positioning, media pricing and operating performance in greater depth, **[request Ken Research Competition Benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
-
-**[Request the Vietnam Advertising Market sample report](https://www.kenresearch.com/sample-report/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying market segmentation and competitive research framework.
-
-## 7. Strategic priorities for advertisers and market entrants
-
-The next investment cycle should focus on capabilities that improve the quality of advertising decisions. An advertiser can begin by defining the business outcome and the eligible customer segment, establishing a comparable performance baseline and testing incremental results across selected channels. Scaling should follow evidence rather than a predetermined media mix.
-
-For agencies, the opportunity lies in developing specialist skills without fragmenting delivery. A business that offers creative production, campaign management and measurement needs clear responsibility for each part of the work. Investing in reporting technology does not solve inconsistent campaign definitions; the underlying data must first be reliable.
-
-Market entrants should also determine whether their advantages travel across customers. A technology provider with expertise in one retail vertical may require integration work to serve a bank or industrial advertiser. A creator network with strong reach in one city may not offer comparable effectiveness in every region. The market's overall CAGR should not be used as a substitute for an achievable customer-level revenue forecast.
-
-Research should answer practical questions: what makes advertisers switch agencies, how do buyers select a measurement platform, and which services are procured through annual contracts rather than one-off projects? **[Connect with Ken Survey's primary research experts](https://www.kenresearch.com/book-a-discovery-call?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore advertiser needs and purchasing criteria. Businesses assessing entry or expansion can **[speak with Ken Consulting's strategic advisory team](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to assess channel economics, competitive positioning and investment sequencing.
-
 ## Frequently asked questions
 
 ### What is the Vietnam Advertising Market size in 2025 and 2026?
@@ -318,28 +217,6 @@ Vietnam's projected USD 4.75 billion advertising market creates opportunities ac
 
 **[Explore the Vietnam Advertising Market forecast and request a sample report](https://www.kenresearch.com/sample-report/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying research.
 
-### What is Vietnam's digital advertising market value?
-
-Applying Ken Research's digital share to the total market gives USD 1.83 billion in 2025 and a projected USD 3.5625 billion by 2031. These are calculated estimates, not independently reported totals.
-
-### Is advertising revenue the same as e-commerce sales?
-
-No. The **[Vietnam advertising industry research](https://www.kenresearch.com/industry-reports/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** measures revenue from advertising within its defined scope, not the transaction value of products purchased after seeing ads.
-
-### Why does regulation matter for influencer advertising?
-
-The amended advertising framework addresses people who convey advertisements and cross-border advertising services. Brands should obtain local legal review of campaign obligations and claims before publication.
-
-### How can an advertiser compare competing agencies?
-
-Use comparable retained fees, documented outcomes, delivery costs, client retention and compliance controls. These reveal differences that a gross-billing ranking alone cannot capture.
-
-## Conclusion: measurable commercial value will define the next phase
-
-Vietnam's advertising industry is projected to add USD 1.7 billion in annual revenue between 2025 and 2031. The digital shift is substantial, but successful participants will need to demonstrate measurable customer outcomes, effective content, credible attribution and regulatory discipline rather than rely on audience growth alone.
-
-**[Explore the Vietnam Advertising Market sample report](https://www.kenresearch.com/sample-report/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to examine the full Ken Research forecast and market structure.
-
 ## Related research
 
 - [Vietnam Lip Cosmetics Market](../../../../reports/asia-pacific/vietnam/consumer-goods/vietnam-lip-cosmetics-market.md)
@@ -349,7 +226,6 @@ If you would like to assess commercial performance beyond the market forecast, *
 
 ## Source and interpretation notes
 
-- [Law 75/2025/QH15, amendments to Vietnam's Advertising Law](https://thuvienphapluat.vn/van-ban/EN/Thuong-mai/Law-75-2025-QH15-amendments-to-certain-Articles-of-the-Law-on-Advertising/671036/tieng-anh.aspx); [Decree 342/2025/ND-CP](https://english.luatvietnam.vn/decree-no-342-2025-nd-cp-dated-december-26-2025-of-the-government-amending-and-supplementing-a-number-of-articles-of-the-law-on-advertising-422938-doc1.html/). Regulatory overview only.
 - **[Vietnam Advertising Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, market overview and market data chapters, reviewed 2026-12-09.
 - The report's public summary contains inconsistent date labels (including a 2030 projection label in some widgets); the detailed annual series and forward-looking narrative establish the 2025 base and 2031 terminal forecast.
 - The original report is the source for its market estimates. This public briefing provides independent interpretation, not the full paid report. Any derived changes and CAGR are calculations from the displayed rounded values.
