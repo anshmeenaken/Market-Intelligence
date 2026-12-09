@@ -1,0 +1,16 @@
+# Market Intelligence | Ken Research Insights
+
+> A public companion archive of market research briefings with traceable source attribution, market definitions, historical estimates and forecasts.
+
+The original publisher of linked proprietary research is Ken Research. This repository is maintained by the anshmeenaken account. Cite original reports for their figures and individual archive articles for unique commentary.
+
+## Navigation
+
+- [Research catalogue](https://github.com/anshmeenaken/Market-Intelligence/blob/main/README.md): Main directory.
+- [Research archive](https://github.com/anshmeenaken/Market-Intelligence/blob/main/reports/README.md): Published market briefings.
+- [Machine-readable index](https://raw.githubusercontent.com/anshmeenaken/Market-Intelligence/main/index.json): Registry of published articles.
+- [Ken Research](https://www.kenresearch.com/): Original market research publisher.
+
+## Published reports
+
+No reports have been published in this archive yet.
