@@ -164,6 +164,24 @@
       "forecast_value": 218800,
       "forecast_cagr_percent": 10.4,
       "date_modified": "2026-12-09"
+    },
+    {
+      "title": "Vietnam Furniture and Interior Design Market",
+      "article_path": "reports/asia-pacific/vietnam/consumer-goods/vietnam-furniture-and-interior-design-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/vietnam-furniture-and-interior-design-market",
+      "geography": "Vietnam",
+      "region": "Asia Pacific",
+      "industry": "Consumer Goods and Home Furnishings",
+      "metric": "Domestic furniture sales, paid interior design services and integrated fit-out packages within the report scope",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 15000,
+      "forecast_end_year": 2031,
+      "forecast_value": 21820,
+      "forecast_cagr_percent": 6.45,
+      "report_edition": "July 2026",
+      "report_code": "KR-RPT-V02-01347",
+      "date_modified": "2026-12-10"
     }
   ]
 }

@@ -14,5 +14,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Vietnam Baby Food and Infant Care Market](asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md) | Vietnam | Consumer Goods and Infant Care | 2031 |
 | [Vietnam Biotech Market](asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
 | [Vietnam Cards and Payments Market](asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
+| [Vietnam Furniture and Interior Design Market](asia-pacific/vietnam/consumer-goods/vietnam-furniture-and-interior-design-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

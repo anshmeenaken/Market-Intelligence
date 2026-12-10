@@ -19,6 +19,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Vietnam Baby Food and Infant Care Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md) | Vietnam | Consumer Goods and Infant Care | 2031 |
 | [Vietnam Biotech Market](reports/asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
 | [Vietnam Cards and Payments Market](reports/asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
+| [Vietnam Furniture and Interior Design Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-furniture-and-interior-design-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
@@ -47,7 +48,7 @@ Looking to understand customer preferences and unmet demand? **[Connect with Ken
 
 If you are evaluating market entry, expansion or new revenue opportunities, **[speak with Ken Consulting's strategy experts](https://www.kenresearch.com/talk-to-us?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** to explore commercially relevant growth strategies.
 
-To discover more research insights, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)**.
+To discover more research insights, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/favorites?q=kenresearch.com)**.
 
 ## Editorial and publishing standards
 
