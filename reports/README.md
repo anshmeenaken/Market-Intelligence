@@ -15,5 +15,9 @@ Browse published market research by region, geography and industry. Figures are 
 | [Vietnam Biotech Market](asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
 | [Vietnam Cards and Payments Market](asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
 | [Vietnam Furniture and Interior Design Market](asia-pacific/vietnam/consumer-goods/vietnam-furniture-and-interior-design-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
+| [India Warehousing Market](asia-pacific/india/logistics/india-warehousing-market.md) | India | Logistics and Warehousing | 2032 |
+| [India Travel Insurance Market](asia-pacific/india/financial-services/india-travel-insurance-market.md) | India | Insurance and Financial Services | 2032 |
+| [India Vaccine Market](asia-pacific/india/healthcare-biotechnology/india-vaccine-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [India HVAC System Market](asia-pacific/india/manufacturing/india-hvac-system-market.md) | India | Manufacturing and Construction | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

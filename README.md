@@ -20,6 +20,10 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Vietnam Biotech Market](reports/asia-pacific/vietnam/healthcare-biotechnology/vietnam-biotech-market.md) | Vietnam | Healthcare and Biotechnology | 2031 |
 | [Vietnam Cards and Payments Market](reports/asia-pacific/vietnam/financial-services/vietnam-cards-and-payments-market.md) | Vietnam | Financial Services | 2031 |
 | [Vietnam Furniture and Interior Design Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-furniture-and-interior-design-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
+| [India Warehousing Market](reports/asia-pacific/india/logistics/india-warehousing-market.md) | India | Logistics and Warehousing | 2032 |
+| [India Travel Insurance Market](reports/asia-pacific/india/financial-services/india-travel-insurance-market.md) | India | Insurance and Financial Services | 2032 |
+| [India Vaccine Market](reports/asia-pacific/india/healthcare-biotechnology/india-vaccine-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [India HVAC System Market](reports/asia-pacific/india/manufacturing/india-hvac-system-market.md) | India | Manufacturing and Construction | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
