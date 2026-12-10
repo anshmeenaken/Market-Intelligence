@@ -319,6 +319,22 @@
       "report_edition": "October 2025",
       "report_code": "KRAB5500",
       "date_modified": "2026-12-10"
+    },
+    {
+      "title": "India Electric Vehicle Market",
+      "article_path": "reports/asia-pacific/india/automotive/india-ev-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-ev-market",
+      "geography": "India",
+      "region": "Asia Pacific",
+      "industry": "Automotive and Electric Mobility",
+      "metric": "New electric vehicle market sales revenue within the publisher's vehicle-category scope",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 8650,
+      "forecast_end_year": 2030,
+      "forecast_value": 30500,
+      "forecast_cagr_percent": 28.66,
+      "date_modified": "2026-12-10"
     }
   ]
 }
