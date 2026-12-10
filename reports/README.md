@@ -19,5 +19,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [India Travel Insurance Market](asia-pacific/india/financial-services/india-travel-insurance-market.md) | India | Insurance and Financial Services | 2032 |
 | [India Vaccine Market](asia-pacific/india/healthcare-biotechnology/india-vaccine-market.md) | India | Healthcare and Biotechnology | 2032 |
 | [India HVAC System Market](asia-pacific/india/manufacturing/india-hvac-system-market.md) | India | Manufacturing and Construction | 2032 |
+| [Global Textile Market](global/global/manufacturing/global-textile-market.md) | Global | Textiles and Manufacturing | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

@@ -254,6 +254,22 @@
       "report_edition": "August 2026",
       "report_code": "KR-RPT-V02-02154",
       "date_modified": "2026-12-10"
+    },
+    {
+      "title": "Global Textile Market",
+      "article_path": "reports/global/global/manufacturing/global-textile-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/global-textile-market",
+      "geography": "Global",
+      "region": "Global",
+      "industry": "Textiles and Manufacturing",
+      "metric": "Textile manufacturing revenue including fibres, yarns, fabrics, nonwovens, technical and made-up textiles; excludes downstream apparel retail",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1100000,
+      "forecast_end_year": 2032,
+      "forecast_value": 1467000,
+      "forecast_cagr_percent": 4.2,
+      "date_modified": "2026-12-10"
     }
   ]
 }
