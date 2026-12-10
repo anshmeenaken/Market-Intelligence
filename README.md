@@ -25,6 +25,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [India Vaccine Market](reports/asia-pacific/india/healthcare-biotechnology/india-vaccine-market.md) | India | Healthcare and Biotechnology | 2032 |
 | [India HVAC System Market](reports/asia-pacific/india/manufacturing/india-hvac-system-market.md) | India | Manufacturing and Construction | 2032 |
 | [Global Textile Market](reports/global/global/manufacturing/global-textile-market.md) | Global | Textiles and Manufacturing | 2032 |
+| [India Smart Homes Market](reports/asia-pacific/india/technology/india-smart-homes-market.md) | India | Technology and Consumer Electronics | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

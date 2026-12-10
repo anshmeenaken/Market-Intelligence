@@ -270,6 +270,22 @@
       "forecast_value": 1467000,
       "forecast_cagr_percent": 4.2,
       "date_modified": "2026-12-10"
+    },
+    {
+      "title": "India Smart Homes Market",
+      "article_path": "reports/asia-pacific/india/technology/india-smart-homes-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-smart-homes-market",
+      "geography": "India",
+      "region": "Asia Pacific",
+      "industry": "Technology and Consumer Electronics",
+      "metric": "Broad connected-home revenue within the publisher's device, system and service scope",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 7609,
+      "forecast_end_year": 2032,
+      "forecast_value": 43335,
+      "forecast_cagr_percent": 28.21,
+      "date_modified": "2026-12-10"
     }
   ]
 }
