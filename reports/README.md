@@ -22,5 +22,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Global Textile Market](global/global/manufacturing/global-textile-market.md) | Global | Textiles and Manufacturing | 2032 |
 | [India Smart Homes Market](asia-pacific/india/technology/india-smart-homes-market.md) | India | Technology and Consumer Electronics | 2032 |
 | [India Float Glass Market](asia-pacific/india/manufacturing/india-float-glass-market.md) | India | Construction Materials and Glass Manufacturing | 2032 |
+| [Egypt Cybersecurity and Threat Intelligence Market](middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 (methodology horizon) |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

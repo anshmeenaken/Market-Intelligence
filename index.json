@@ -302,6 +302,23 @@
       "forecast_value": 1644,
       "forecast_cagr_percent": 5.6,
       "date_modified": "2026-12-10"
+    },
+    {
+      "title": "Egypt Cybersecurity and Threat Intelligence Market",
+      "article_path": "reports/middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md",
+      "source_url": "https://www.kenresearch.com/egypt-cybersecurity-and-threat-intelligence-market",
+      "geography": "Egypt",
+      "region": "Middle East and Africa",
+      "industry": "Cybersecurity and Technology",
+      "metric": "Broad cybersecurity products and threat intelligence service revenue as defined by the publisher",
+      "unit": "USD million",
+      "base_year": 2024,
+      "base_value": 1200,
+      "forecast_end_year": 2030,
+      "forecast_endpoint_status": "Methodology horizon; numerical endpoint and CAGR not publicly disclosed",
+      "report_edition": "October 2025",
+      "report_code": "KRAB5500",
+      "date_modified": "2026-12-10"
     }
   ]
 }
