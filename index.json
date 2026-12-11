@@ -479,6 +479,22 @@
       "forecast_value": 339,
       "forecast_cagr_percent": 8.62,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Indonesia Defense Market",
+      "article_path": "reports/asia-pacific/indonesia/defense/indonesia-defense-market.md",
+      "source_url": "https://www.kenresearch.com/indonesia-defense-market",
+      "geography": "Indonesia",
+      "region": "Asia Pacific",
+      "industry": "Defense and Security",
+      "metric": "Defense market value within the publisher’s procurement scope",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 9300,
+      "forecast_end_year": 2032,
+      "forecast_value": 12800,
+      "forecast_cagr_percent": 4.67,
+      "date_modified": "2026-12-11"
     }
   ]
 }
