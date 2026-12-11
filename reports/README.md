@@ -36,5 +36,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Indonesia Defense Market](asia-pacific/indonesia/defense/indonesia-defense-market.md) | Indonesia | Defense and Security | 2032 |
 | [Indonesia Satellite Communications Market](asia-pacific/indonesia/technology/indonesia-satellite-communication-market.md) | Indonesia | Satellite Communications and Telecom | 2032 |
 | [Kenya Nutritional & Dietary Supplements Market](middle-east-africa/kenya/healthcare-biotechnology/kenya-nutritional-dietary-supplements-market.md) | Kenya | Nutrition and Consumer Health | 2032 |
+| [Nigeria Mobile Payments and FinTech Ecosystem Market](middle-east-africa/nigeria/financial-services/nigeria-mobile-payments-and-fintech-ecosystem-market.md) | Nigeria | Financial Services and FinTech | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

@@ -527,6 +527,22 @@
       "forecast_value": 745,
       "forecast_cagr_percent": 8.91,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Nigeria Mobile Payments and FinTech Ecosystem Market",
+      "article_path": "reports/middle-east-africa/nigeria/financial-services/nigeria-mobile-payments-and-fintech-ecosystem-market.md",
+      "source_url": "https://www.kenresearch.com/nigeria-mobile-payments-and-fintech-ecosystem-market",
+      "geography": "Nigeria",
+      "region": "Middle East and Africa",
+      "industry": "Financial Services and FinTech",
+      "metric": "Mobile payments and FinTech provider revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 4260,
+      "forecast_end_year": 2032,
+      "forecast_value": 12626,
+      "forecast_cagr_percent": 16.79,
+      "date_modified": "2026-12-11"
     }
   ]
 }
