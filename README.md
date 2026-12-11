@@ -44,6 +44,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Nigeria Mobile Payments and FinTech Ecosystem Market](reports/middle-east-africa/nigeria/financial-services/nigeria-mobile-payments-and-fintech-ecosystem-market.md) | Nigeria | Financial Services and FinTech | 2032 |
 | [North America Freight Transportation Market](reports/north-america/north-america/logistics/north-america-freight-market.md) | North America | Freight and Logistics | 2032 |
 | [North America Spa Market](reports/north-america/north-america/travel-hospitality/north-america-spa-market.md) | North America | Spa and Wellness Services | 2032 |
+| [Oman Carbon Dioxide Market](reports/middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md) | Oman | Industrial Gases and Chemicals | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

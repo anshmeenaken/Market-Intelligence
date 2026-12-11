@@ -575,6 +575,22 @@
       "forecast_value": 61806,
       "forecast_cagr_percent": 6.4,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Oman Carbon Dioxide Market",
+      "article_path": "reports/middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md",
+      "source_url": "https://www.kenresearch.com/oman-carbon-dioxide-market",
+      "geography": "Oman",
+      "region": "Middle East and Africa",
+      "industry": "Industrial Gases and Chemicals",
+      "metric": "Commercial merchant carbon dioxide sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 59,
+      "forecast_end_year": 2032,
+      "forecast_value": 70,
+      "forecast_cagr_percent": 2.47,
+      "date_modified": "2026-12-11"
     }
   ]
 }
