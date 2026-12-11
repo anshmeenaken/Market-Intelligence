@@ -639,6 +639,23 @@
       "forecast_value": 3692,
       "forecast_cagr_percent": 6.2,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "KSA Digital Payments Market",
+      "article_path": "reports/middle-east-africa/saudi-arabia/financial-services/ksa-digital-payments-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/ksa-digital-payments-market",
+      "geography": "Saudi Arabia",
+      "region": "Middle East and Africa",
+      "industry": "Financial Services and Payments",
+      "metric": "Digital payment provider revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1300,
+      "forecast_end_year": 2031,
+      "forecast_value": 2797,
+      "forecast_cagr_percent": 13.62,
+      "forecast_cagr_period": "2026-2031",
+      "date_modified": "2026-12-11"
     }
   ]
 }
