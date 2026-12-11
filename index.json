@@ -335,6 +335,22 @@
       "forecast_value": 30500,
       "forecast_cagr_percent": 28.66,
       "date_modified": "2026-12-10"
+    },
+    {
+      "title": "India Electric Forklift Market",
+      "article_path": "reports/asia-pacific/india/logistics/india-electric-forklift-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/india-electric-forklift-market",
+      "geography": "India",
+      "region": "Asia Pacific",
+      "industry": "Material Handling and Logistics",
+      "metric": "Electric forklift market value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 2350,
+      "forecast_end_year": 2032,
+      "forecast_value": 6140,
+      "forecast_cagr_percent": 14.71,
+      "date_modified": "2026-12-11"
     }
   ]
 }

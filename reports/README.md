@@ -24,5 +24,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [India Float Glass Market](asia-pacific/india/manufacturing/india-float-glass-market.md) | India | Construction Materials and Glass Manufacturing | 2032 |
 | [Egypt Cybersecurity and Threat Intelligence Market](middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 (methodology horizon) |
 | [India Electric Vehicle Market](asia-pacific/india/automotive/india-ev-market.md) | India | Automotive and Electric Mobility | 2030 |
+| [India Electric Forklift Market](asia-pacific/india/logistics/india-electric-forklift-market.md) | India | Material Handling and Logistics | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

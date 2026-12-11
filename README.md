@@ -29,6 +29,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [India Float Glass Market](reports/asia-pacific/india/manufacturing/india-float-glass-market.md) | India | Construction Materials and Glass Manufacturing | 2032 |
 | [Egypt Cybersecurity and Threat Intelligence Market](reports/middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 (methodology horizon) |
 | [India Electric Vehicle Market](reports/asia-pacific/india/automotive/india-ev-market.md) | India | Automotive and Electric Mobility | 2030 |
+| [India Electric Forklift Market](reports/asia-pacific/india/logistics/india-electric-forklift-market.md) | India | Material Handling and Logistics | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
