@@ -415,6 +415,22 @@
       "forecast_value": 10202,
       "forecast_cagr_percent": 15.37,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Vietnam Luxury Travel Market",
+      "article_path": "reports/asia-pacific/vietnam/travel-hospitality/vietnam-luxury-travel-market.md",
+      "source_url": "https://www.kenresearch.com/vietnam-luxury-travel-market",
+      "geography": "Vietnam",
+      "region": "Asia Pacific",
+      "industry": "Travel and Hospitality",
+      "metric": "Booked luxury travel expenditure",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 3200,
+      "forecast_end_year": 2032,
+      "forecast_value": 6840,
+      "forecast_cagr_percent": 11.46,
+      "date_modified": "2026-12-11"
     }
   ]
 }
