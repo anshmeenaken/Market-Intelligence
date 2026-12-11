@@ -25,5 +25,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Egypt Cybersecurity and Threat Intelligence Market](middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 (methodology horizon) |
 | [India Electric Vehicle Market](asia-pacific/india/automotive/india-ev-market.md) | India | Automotive and Electric Mobility | 2030 |
 | [India Electric Forklift Market](asia-pacific/india/logistics/india-electric-forklift-market.md) | India | Material Handling and Logistics | 2032 |
+| [Philippines Smart Mobility & Ride-Hailing Market](asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md) | Philippines | Mobility Services | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

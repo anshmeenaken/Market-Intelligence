@@ -351,6 +351,22 @@
       "forecast_value": 6140,
       "forecast_cagr_percent": 14.71,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Philippines Smart Mobility & Ride-Hailing Market",
+      "article_path": "reports/asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md",
+      "source_url": "https://www.kenresearch.com/philippines-smart-mobility-ride-hailing-market",
+      "geography": "Philippines",
+      "region": "Asia Pacific",
+      "industry": "Mobility Services",
+      "metric": "Paid app-based passenger ride booking value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1200,
+      "forecast_end_year": 2032,
+      "forecast_value": 3144,
+      "forecast_cagr_percent": 14.75,
+      "date_modified": "2026-12-11"
     }
   ]
 }
