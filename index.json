@@ -543,6 +543,22 @@
       "forecast_value": 12626,
       "forecast_cagr_percent": 16.79,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "North America Freight Transportation Market",
+      "article_path": "reports/north-america/north-america/logistics/north-america-freight-market.md",
+      "source_url": "https://www.kenresearch.com/north-america-freight-market",
+      "geography": "North America",
+      "region": "North America",
+      "industry": "Freight and Logistics",
+      "metric": "Freight transportation services revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1510000,
+      "forecast_end_year": 2032,
+      "forecast_value": 2000000,
+      "forecast_cagr_percent": 4.1,
+      "date_modified": "2026-12-11"
     }
   ]
 }
