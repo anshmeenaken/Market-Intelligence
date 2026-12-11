@@ -32,5 +32,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Vietnam Luxury Travel Market](asia-pacific/vietnam/travel-hospitality/vietnam-luxury-travel-market.md) | Vietnam | Travel and Hospitality | 2032 |
 | [Europe Beer Market](europe/europe/food-beverages/europe-beer-market.md) | Europe | Food and Beverages | 2032 |
 | [Kenya Fertilizer & Crop Inputs Market](middle-east-africa/kenya/agriculture/kenya-fertilizer-crop-inputs-market.md) | Kenya | Agriculture and Crop Inputs | 2032 |
+| [Kuwait Premium Bottled Water Market](middle-east-africa/kuwait/food-beverages/kuwait-premium-bottled-water-market.md) | Kuwait | Food and Beverages | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

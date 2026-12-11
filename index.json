@@ -463,6 +463,22 @@
       "forecast_value": 2042,
       "forecast_cagr_percent": 6.9,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Kuwait Premium Bottled Water Market",
+      "article_path": "reports/middle-east-africa/kuwait/food-beverages/kuwait-premium-bottled-water-market.md",
+      "source_url": "https://www.kenresearch.com/kuwait-premium-bottled-water-market",
+      "geography": "Kuwait",
+      "region": "Middle East and Africa",
+      "industry": "Food and Beverages",
+      "metric": "Premium bottled water sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 190,
+      "forecast_end_year": 2032,
+      "forecast_value": 339,
+      "forecast_cagr_percent": 8.62,
+      "date_modified": "2026-12-11"
     }
   ]
 }
