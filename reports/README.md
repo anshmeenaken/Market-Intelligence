@@ -34,5 +34,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Kenya Fertilizer & Crop Inputs Market](middle-east-africa/kenya/agriculture/kenya-fertilizer-crop-inputs-market.md) | Kenya | Agriculture and Crop Inputs | 2032 |
 | [Kuwait Premium Bottled Water Market](middle-east-africa/kuwait/food-beverages/kuwait-premium-bottled-water-market.md) | Kuwait | Food and Beverages | 2032 |
 | [Indonesia Defense Market](asia-pacific/indonesia/defense/indonesia-defense-market.md) | Indonesia | Defense and Security | 2032 |
+| [Indonesia Satellite Communications Market](asia-pacific/indonesia/technology/indonesia-satellite-communication-market.md) | Indonesia | Satellite Communications and Telecom | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
