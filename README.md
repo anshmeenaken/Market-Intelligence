@@ -40,6 +40,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Kuwait Premium Bottled Water Market](reports/middle-east-africa/kuwait/food-beverages/kuwait-premium-bottled-water-market.md) | Kuwait | Food and Beverages | 2032 |
 | [Indonesia Defense Market](reports/asia-pacific/indonesia/defense/indonesia-defense-market.md) | Indonesia | Defense and Security | 2032 |
 | [Indonesia Satellite Communications Market](reports/asia-pacific/indonesia/technology/indonesia-satellite-communication-market.md) | Indonesia | Satellite Communications and Telecom | 2032 |
+| [Kenya Nutritional & Dietary Supplements Market](reports/middle-east-africa/kenya/healthcare-biotechnology/kenya-nutritional-dietary-supplements-market.md) | Kenya | Nutrition and Consumer Health | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

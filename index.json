@@ -511,6 +511,22 @@
       "forecast_value": 1160,
       "forecast_cagr_percent": 5.5,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Kenya Nutritional & Dietary Supplements Market",
+      "article_path": "reports/middle-east-africa/kenya/healthcare-biotechnology/kenya-nutritional-dietary-supplements-market.md",
+      "source_url": "https://www.kenresearch.com/kenya-nutritional-dietary-supplements-market",
+      "geography": "Kenya",
+      "region": "Middle East and Africa",
+      "industry": "Nutrition and Consumer Health",
+      "metric": "Nutritional and dietary supplement sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 410,
+      "forecast_end_year": 2032,
+      "forecast_value": 745,
+      "forecast_cagr_percent": 8.91,
+      "date_modified": "2026-12-11"
     }
   ]
 }
