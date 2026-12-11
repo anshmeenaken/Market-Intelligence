@@ -28,5 +28,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Philippines Smart Mobility & Ride-Hailing Market](asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md) | Philippines | Mobility Services | 2032 |
 | [Thailand Consumer Electronics Market](asia-pacific/thailand/technology/thailand-consumer-electronics-market.md) | Thailand | Technology and Consumer Electronics | 2032 |
 | [Turkey Cybersecurity Market](middle-east-africa/turkey/technology/turkey-cybersecurity-market.md) | Turkey | Cybersecurity and Technology | 2032 |
+| [Vietnam FinTech and Digital Payments Market](asia-pacific/vietnam/financial-services/vietnam-fintech-and-digital-payments-market.md) | Vietnam | Financial Services and FinTech | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

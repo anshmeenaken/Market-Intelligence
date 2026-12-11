@@ -399,6 +399,22 @@
       "forecast_value": 3570,
       "forecast_cagr_percent": 13.19,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Vietnam FinTech and Digital Payments Market",
+      "article_path": "reports/asia-pacific/vietnam/financial-services/vietnam-fintech-and-digital-payments-market.md",
+      "source_url": "https://www.kenresearch.com/vietnam-fintech-and-digital-payments-market",
+      "geography": "Vietnam",
+      "region": "Asia Pacific",
+      "industry": "Financial Services and FinTech",
+      "metric": "FinTech and digital payments provider revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 3750,
+      "forecast_end_year": 2032,
+      "forecast_value": 10202,
+      "forecast_cagr_percent": 15.37,
+      "date_modified": "2026-12-11"
     }
   ]
 }

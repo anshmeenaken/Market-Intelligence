@@ -33,6 +33,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Philippines Smart Mobility & Ride-Hailing Market](reports/asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md) | Philippines | Mobility Services | 2032 |
 | [Thailand Consumer Electronics Market](reports/asia-pacific/thailand/technology/thailand-consumer-electronics-market.md) | Thailand | Technology and Consumer Electronics | 2032 |
 | [Turkey Cybersecurity Market](reports/middle-east-africa/turkey/technology/turkey-cybersecurity-market.md) | Turkey | Cybersecurity and Technology | 2032 |
+| [Vietnam FinTech and Digital Payments Market](reports/asia-pacific/vietnam/financial-services/vietnam-fintech-and-digital-payments-market.md) | Vietnam | Financial Services and FinTech | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
