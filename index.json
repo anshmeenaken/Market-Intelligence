@@ -447,6 +447,22 @@
       "forecast_value": 175809,
       "forecast_cagr_percent": 1.77,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Kenya Fertilizer & Crop Inputs Market",
+      "article_path": "reports/middle-east-africa/kenya/agriculture/kenya-fertilizer-crop-inputs-market.md",
+      "source_url": "https://www.kenresearch.com/kenya-fertilizer-crop-inputs-market",
+      "geography": "Kenya",
+      "region": "Middle East and Africa",
+      "industry": "Agriculture and Crop Inputs",
+      "metric": "Fertilizer and crop-input sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1280,
+      "forecast_end_year": 2032,
+      "forecast_value": 2042,
+      "forecast_cagr_percent": 6.9,
+      "date_modified": "2026-12-11"
     }
   ]
 }

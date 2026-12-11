@@ -36,6 +36,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Vietnam FinTech and Digital Payments Market](reports/asia-pacific/vietnam/financial-services/vietnam-fintech-and-digital-payments-market.md) | Vietnam | Financial Services and FinTech | 2032 |
 | [Vietnam Luxury Travel Market](reports/asia-pacific/vietnam/travel-hospitality/vietnam-luxury-travel-market.md) | Vietnam | Travel and Hospitality | 2032 |
 | [Europe Beer Market](reports/europe/europe/food-beverages/europe-beer-market.md) | Europe | Food and Beverages | 2032 |
+| [Kenya Fertilizer & Crop Inputs Market](reports/middle-east-africa/kenya/agriculture/kenya-fertilizer-crop-inputs-market.md) | Kenya | Agriculture and Crop Inputs | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
