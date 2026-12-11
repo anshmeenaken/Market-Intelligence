@@ -623,6 +623,22 @@
       "forecast_value": 43305,
       "forecast_cagr_percent": 5.48,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Australia Frozen Desserts Market",
+      "article_path": "reports/asia-pacific/australia/food-beverages/australia-frozen-desserts-market.md",
+      "source_url": "https://www.kenresearch.com/australia-frozen-desserts-market",
+      "geography": "Australia",
+      "region": "Asia Pacific",
+      "industry": "Food and Beverages",
+      "metric": "Frozen desserts sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 2423,
+      "forecast_end_year": 2032,
+      "forecast_value": 3692,
+      "forecast_cagr_percent": 6.2,
+      "date_modified": "2026-12-11"
     }
   ]
 }

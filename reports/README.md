@@ -42,5 +42,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Oman Carbon Dioxide Market](middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md) | Oman | Industrial Gases and Chemicals | 2032 |
 | [Vietnam Testing, Inspection & Certification (TIC) Market](asia-pacific/vietnam/manufacturing/vietnam-testing-inspection-certification-tic-market.md) | Vietnam | Testing, Inspection and Certification | 2032 |
 | [Asia-Pacific Refractories Market](asia-pacific/asia-pacific/manufacturing/asia-pacific-refractories-market.md) | Asia Pacific | Refractories and Industrial Materials | 2032 |
+| [Australia Frozen Desserts Market](asia-pacific/australia/food-beverages/australia-frozen-desserts-market.md) | Australia | Food and Beverages | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

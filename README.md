@@ -47,6 +47,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Oman Carbon Dioxide Market](reports/middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md) | Oman | Industrial Gases and Chemicals | 2032 |
 | [Vietnam Testing, Inspection & Certification (TIC) Market](reports/asia-pacific/vietnam/manufacturing/vietnam-testing-inspection-certification-tic-market.md) | Vietnam | Testing, Inspection and Certification | 2032 |
 | [Asia-Pacific Refractories Market](reports/asia-pacific/asia-pacific/manufacturing/asia-pacific-refractories-market.md) | Asia Pacific | Refractories and Industrial Materials | 2032 |
+| [Australia Frozen Desserts Market](reports/asia-pacific/australia/food-beverages/australia-frozen-desserts-market.md) | Australia | Food and Beverages | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
