@@ -32,6 +32,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [India Electric Forklift Market](reports/asia-pacific/india/logistics/india-electric-forklift-market.md) | India | Material Handling and Logistics | 2032 |
 | [Philippines Smart Mobility & Ride-Hailing Market](reports/asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md) | Philippines | Mobility Services | 2032 |
 | [Thailand Consumer Electronics Market](reports/asia-pacific/thailand/technology/thailand-consumer-electronics-market.md) | Thailand | Technology and Consumer Electronics | 2032 |
+| [Turkey Cybersecurity Market](reports/middle-east-africa/turkey/technology/turkey-cybersecurity-market.md) | Turkey | Cybersecurity and Technology | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

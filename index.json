@@ -383,6 +383,22 @@
       "forecast_value": 11526,
       "forecast_cagr_percent": 9.78,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Turkey Cybersecurity Market",
+      "article_path": "reports/middle-east-africa/turkey/technology/turkey-cybersecurity-market.md",
+      "source_url": "https://www.kenresearch.com/turkey-cybersecurity-market",
+      "geography": "Turkey",
+      "region": "Middle East and Africa",
+      "industry": "Cybersecurity and Technology",
+      "metric": "Cybersecurity product and service revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 1500,
+      "forecast_end_year": 2032,
+      "forecast_value": 3570,
+      "forecast_cagr_percent": 13.19,
+      "date_modified": "2026-12-11"
     }
   ]
 }
