@@ -367,6 +367,22 @@
       "forecast_value": 3144,
       "forecast_cagr_percent": 14.75,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Thailand Consumer Electronics Market",
+      "article_path": "reports/asia-pacific/thailand/technology/thailand-consumer-electronics-market.md",
+      "source_url": "https://www.kenresearch.com/thailand-consumer-electronics-market",
+      "geography": "Thailand",
+      "region": "Asia Pacific",
+      "industry": "Technology and Consumer Electronics",
+      "metric": "Consumer electronics device sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 6000,
+      "forecast_end_year": 2032,
+      "forecast_value": 11526,
+      "forecast_cagr_percent": 9.78,
+      "date_modified": "2026-12-11"
     }
   ]
 }
