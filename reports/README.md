@@ -38,5 +38,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Kenya Nutritional & Dietary Supplements Market](middle-east-africa/kenya/healthcare-biotechnology/kenya-nutritional-dietary-supplements-market.md) | Kenya | Nutrition and Consumer Health | 2032 |
 | [Nigeria Mobile Payments and FinTech Ecosystem Market](middle-east-africa/nigeria/financial-services/nigeria-mobile-payments-and-fintech-ecosystem-market.md) | Nigeria | Financial Services and FinTech | 2032 |
 | [North America Freight Transportation Market](north-america/north-america/logistics/north-america-freight-market.md) | North America | Freight and Logistics | 2032 |
+| [North America Spa Market](north-america/north-america/travel-hospitality/north-america-spa-market.md) | North America | Spa and Wellness Services | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

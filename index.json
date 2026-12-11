@@ -559,6 +559,22 @@
       "forecast_value": 2000000,
       "forecast_cagr_percent": 4.1,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "North America Spa Market",
+      "article_path": "reports/north-america/north-america/travel-hospitality/north-america-spa-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/north-america-spa-market",
+      "geography": "North America",
+      "region": "North America",
+      "industry": "Spa and Wellness Services",
+      "metric": "Spa service revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 40000,
+      "forecast_end_year": 2032,
+      "forecast_value": 61806,
+      "forecast_cagr_percent": 6.4,
+      "date_modified": "2026-12-11"
     }
   ]
 }
