@@ -40,5 +40,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [North America Freight Transportation Market](north-america/north-america/logistics/north-america-freight-market.md) | North America | Freight and Logistics | 2032 |
 | [North America Spa Market](north-america/north-america/travel-hospitality/north-america-spa-market.md) | North America | Spa and Wellness Services | 2032 |
 | [Oman Carbon Dioxide Market](middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md) | Oman | Industrial Gases and Chemicals | 2032 |
+| [Vietnam Testing, Inspection & Certification (TIC) Market](asia-pacific/vietnam/manufacturing/vietnam-testing-inspection-certification-tic-market.md) | Vietnam | Testing, Inspection and Certification | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

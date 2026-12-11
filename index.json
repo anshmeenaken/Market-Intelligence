@@ -591,6 +591,22 @@
       "forecast_value": 70,
       "forecast_cagr_percent": 2.47,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Vietnam Testing, Inspection & Certification (TIC) Market",
+      "article_path": "reports/asia-pacific/vietnam/manufacturing/vietnam-testing-inspection-certification-tic-market.md",
+      "source_url": "https://www.kenresearch.com/vietnam-testing-inspection-certification-tic-market",
+      "geography": "Vietnam",
+      "region": "Asia Pacific",
+      "industry": "Testing, Inspection and Certification",
+      "metric": "Testing, inspection and certification service revenue",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 550,
+      "forecast_end_year": 2032,
+      "forecast_value": 983,
+      "forecast_cagr_percent": 8.64,
+      "date_modified": "2026-12-11"
     }
   ]
 }

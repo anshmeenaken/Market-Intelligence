@@ -45,6 +45,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [North America Freight Transportation Market](reports/north-america/north-america/logistics/north-america-freight-market.md) | North America | Freight and Logistics | 2032 |
 | [North America Spa Market](reports/north-america/north-america/travel-hospitality/north-america-spa-market.md) | North America | Spa and Wellness Services | 2032 |
 | [Oman Carbon Dioxide Market](reports/middle-east-africa/oman/chemicals/oman-carbon-dioxide-market.md) | Oman | Industrial Gases and Chemicals | 2032 |
+| [Vietnam Testing, Inspection & Certification (TIC) Market](reports/asia-pacific/vietnam/manufacturing/vietnam-testing-inspection-certification-tic-market.md) | Vietnam | Testing, Inspection and Certification | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
