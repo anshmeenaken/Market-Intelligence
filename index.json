@@ -431,6 +431,22 @@
       "forecast_value": 6840,
       "forecast_cagr_percent": 11.46,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Europe Beer Market",
+      "article_path": "reports/europe/europe/food-beverages/europe-beer-market.md",
+      "source_url": "https://www.kenresearch.com/europe-beer-market",
+      "geography": "Europe",
+      "region": "Europe",
+      "industry": "Food and Beverages",
+      "metric": "Beer market sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 155000,
+      "forecast_end_year": 2032,
+      "forecast_value": 175809,
+      "forecast_cagr_percent": 1.77,
+      "date_modified": "2026-12-11"
     }
   ]
 }

@@ -30,5 +30,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Turkey Cybersecurity Market](middle-east-africa/turkey/technology/turkey-cybersecurity-market.md) | Turkey | Cybersecurity and Technology | 2032 |
 | [Vietnam FinTech and Digital Payments Market](asia-pacific/vietnam/financial-services/vietnam-fintech-and-digital-payments-market.md) | Vietnam | Financial Services and FinTech | 2032 |
 | [Vietnam Luxury Travel Market](asia-pacific/vietnam/travel-hospitality/vietnam-luxury-travel-market.md) | Vietnam | Travel and Hospitality | 2032 |
+| [Europe Beer Market](europe/europe/food-beverages/europe-beer-market.md) | Europe | Food and Beverages | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
