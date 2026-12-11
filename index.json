@@ -607,6 +607,22 @@
       "forecast_value": 983,
       "forecast_cagr_percent": 8.64,
       "date_modified": "2026-12-11"
+    },
+    {
+      "title": "Asia-Pacific Refractories Market",
+      "article_path": "reports/asia-pacific/asia-pacific/manufacturing/asia-pacific-refractories-market.md",
+      "source_url": "https://www.kenresearch.com/industry-reports/asia-pacific-refractories-market",
+      "geography": "Asia Pacific",
+      "region": "Asia Pacific",
+      "industry": "Refractories and Industrial Materials",
+      "metric": "Refractory product market sales value",
+      "unit": "USD million",
+      "base_year": 2025,
+      "base_value": 29800,
+      "forecast_end_year": 2032,
+      "forecast_value": 43305,
+      "forecast_cagr_percent": 5.48,
+      "date_modified": "2026-12-11"
     }
   ]
 }
