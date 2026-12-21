@@ -268,8 +268,7 @@ The forecast USD 8.36 billion Vietnam soft drinks market presents a substantial 
 
 ## Related research
 
-- [Vietnam Baby Food and Infant Care Market](../../../../reports/asia-pacific/vietnam/consumer-goods/vietnam-baby-food-and-infant-care-market.md)
-- [Vietnam Advertising Market](../../../../reports/asia-pacific/vietnam/media-advertising/vietnam-advertising-market.md)
+- [Vietnam Ice Cream Market](vietnam-ice-cream-market.md) - adjacent research on convenience and impulse demand, with separate market definitions.
 
 
 <a id="section-source-and-interpretation-notes"></a>

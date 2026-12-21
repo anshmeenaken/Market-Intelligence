@@ -1,6 +1,6 @@
 ---
 title: "Indonesia Satellite Communications Market Size, Growth and Forecast to 2032 | Ken Research"
-description: "Indonesia Satellite Communications Market: USD 800.2 million in 2025, USD 1,160 million forecast by 2032, 5.5% published CAGR."
+description: "Indonesia Satellite Communications Market: USD 800.2 million in 2025, USD 1,160 million forecast by 2032, 5.5% published CAGR. Conflicting headline and annual market table; headline endpoints only, pending publisher reconciliation."
 research_publisher: "Ken Research"
 geography: "Indonesia"
 region: "Asia Pacific"
@@ -16,6 +16,7 @@ forecast_cagr_percent: 5.5
 date_published: "2026-12-11"
 date_modified: "2026-12-21"
 source_url: "https://www.kenresearch.com/industry-reports/indonesia-satellite-communication-market"
+data_quality_note: "Conflicting headline and annual market table; headline endpoints only, pending publisher reconciliation."
 layout: "default"
 ---
 # Indonesia Satellite Communications Market Size, Growth and Forecast to 2032 | Ken Research

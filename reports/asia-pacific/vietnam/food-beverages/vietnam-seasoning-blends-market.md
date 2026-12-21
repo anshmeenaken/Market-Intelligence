@@ -1,6 +1,6 @@
 ---
 title: "Vietnam Seasoning Blends Market Size, Growth and Forecast to 2031 | Ken Research"
-description: "Vietnam Seasoning Blends Market: USD 512 million in 2025, USD 817 million forecast by 2031, 8.1% published CAGR."
+description: "Vietnam Seasoning Blends Market: USD 512 million in 2025, USD 817 million forecast by 2031, 8.1% published CAGR. Conflicting headline and detailed series; detailed series used pending publisher reconciliation."
 research_publisher: "Ken Research"
 geography: "Vietnam"
 region: "Asia Pacific"
@@ -16,6 +16,7 @@ forecast_cagr_percent: 8.1
 date_published: "2026-12-21"
 date_modified: "2026-12-21"
 source_url: "https://www.kenresearch.com/vietnam-seasoning-blends-market"
+data_quality_note: "Conflicting headline and detailed series; detailed series used pending publisher reconciliation."
 layout: "default"
 ---
 # Vietnam Seasoning Blends Market Size, Growth and Forecast to 2031 | Ken Research
