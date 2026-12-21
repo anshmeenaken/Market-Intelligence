@@ -27,7 +27,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Global Textile Market](reports/global/global/manufacturing/global-textile-market.md) | Global | Textiles and Manufacturing | 2032 |
 | [India Smart Homes Market](reports/asia-pacific/india/technology/india-smart-homes-market.md) | India | Technology and Consumer Electronics | 2032 |
 | [India Float Glass Market](reports/asia-pacific/india/manufacturing/india-float-glass-market.md) | India | Construction Materials and Glass Manufacturing | 2032 |
-| [Egypt Cybersecurity and Threat Intelligence Market](reports/middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 (methodology horizon) |
+| [Egypt Cybersecurity and Threat Intelligence Market](reports/middle-east-africa/egypt/technology/egypt-cybersecurity-and-threat-intelligence-market.md) | Egypt | Cybersecurity and Technology | 2030 |
 | [India Electric Vehicle Market](reports/asia-pacific/india/automotive/india-ev-market.md) | India | Automotive and Electric Mobility | 2030 |
 | [India Electric Forklift Market](reports/asia-pacific/india/logistics/india-electric-forklift-market.md) | India | Material Handling and Logistics | 2032 |
 | [Philippines Smart Mobility & Ride-Hailing Market](reports/asia-pacific/philippines/automotive/philippines-smart-mobility-ride-hailing-market.md) | Philippines | Mobility Services | 2032 |
@@ -39,7 +39,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Kenya Fertilizer & Crop Inputs Market](reports/middle-east-africa/kenya/agriculture/kenya-fertilizer-crop-inputs-market.md) | Kenya | Agriculture and Crop Inputs | 2032 |
 | [Kuwait Premium Bottled Water Market](reports/middle-east-africa/kuwait/food-beverages/kuwait-premium-bottled-water-market.md) | Kuwait | Food and Beverages | 2032 |
 | [Indonesia Defense Market](reports/asia-pacific/indonesia/defense/indonesia-defense-market.md) | Indonesia | Defense and Security | 2032 |
-| [Indonesia Satellite Communications Market](reports/asia-pacific/indonesia/technology/indonesia-satellite-communication-market.md) | Indonesia | Satellite Communications and Telecom | 2032 |
+| [Indonesia Satellite Communications Market](reports/asia-pacific/indonesia/technology/indonesia-satellite-communication-market.md) | Indonesia | Technology and Telecom | 2032 |
 | [Kenya Nutritional & Dietary Supplements Market](reports/middle-east-africa/kenya/healthcare-biotechnology/kenya-nutritional-dietary-supplements-market.md) | Kenya | Nutrition and Consumer Health | 2032 |
 | [Nigeria Mobile Payments and FinTech Ecosystem Market](reports/middle-east-africa/nigeria/financial-services/nigeria-mobile-payments-and-fintech-ecosystem-market.md) | Nigeria | Financial Services and FinTech | 2032 |
 | [North America Freight Transportation Market](reports/north-america/north-america/logistics/north-america-freight-market.md) | North America | Freight and Logistics | 2032 |
@@ -49,6 +49,32 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Asia-Pacific Refractories Market](reports/asia-pacific/asia-pacific/manufacturing/asia-pacific-refractories-market.md) | Asia Pacific | Refractories and Industrial Materials | 2032 |
 | [Australia Frozen Desserts Market](reports/asia-pacific/australia/food-beverages/australia-frozen-desserts-market.md) | Australia | Food and Beverages | 2032 |
 | [KSA Digital Payments Market](reports/middle-east-africa/saudi-arabia/financial-services/ksa-digital-payments-market.md) | Saudi Arabia | Financial Services and Payments | 2031 |
+| [India Healthcare Market](reports/asia-pacific/india/healthcare-biotechnology/india-healthcare-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [India Diagnostic Services Market](reports/asia-pacific/india/healthcare-biotechnology/india-diagnostics-services-market.md) | India | Healthcare and Biotechnology | 2031 |
+| [Indonesia Snack Food Market](reports/asia-pacific/indonesia/food-beverages/indonesia-snack-food-market.md) | Indonesia | Food and Beverages | 2031 |
+| [India Innerwear Market](reports/asia-pacific/india/consumer-goods/indian-inner-wear-market.md) | India | Consumer Goods and Personal Care | 2031 |
+| [India Packaged Food Market](reports/asia-pacific/india/food-beverages/india-packaged-food-market.md) | India | Food and Beverages | 2031 |
+| [France Luxury Goods Market](reports/europe/france/consumer-goods/france-luxury-goods-market.md) | France | Consumer Goods and Retail | 2031 |
+| [Vietnam Ice Cream Market](reports/asia-pacific/vietnam/food-beverages/vietnam-ice-cream-market.md) | Vietnam | Food and Beverages | 2031 |
+| [Vietnam Seasoning Blends Market](reports/asia-pacific/vietnam/food-beverages/vietnam-seasoning-blends-market.md) | Vietnam | Food and Beverages | 2031 |
+| [India Eggs Market](reports/asia-pacific/india/agriculture/india-eggs-market.md) | India | Agriculture and Animal Care | 2032 |
+| [Thailand Nutritional Supplements and Wellness Market](reports/asia-pacific/thailand/healthcare-biotechnology/thailand-nutritional-supplements-and-wellness-market.md) | Thailand | Healthcare and Biotechnology | 2032 |
+| [Indonesia Food Market](reports/asia-pacific/indonesia/food-beverages/indonesia-food-market.md) | Indonesia | Food and Beverages | 2031 |
+| [United States Coffee Shop Market](reports/north-america/united-states/food-beverages/united-states-coffee-shop-market.md) | United States | Food and Beverages | 2032 |
+| [Indonesia Dairy Food Market](reports/asia-pacific/indonesia/food-beverages/indonesia-dairy-food-market.md) | Indonesia | Food and Beverages | 2032 |
+| [India Beauty and Personal Care Market](reports/asia-pacific/india/consumer-goods/india-beauty-and-personal-care-market.md) | India | Consumer Goods and Personal Care | 2031 |
+| [Brazil Gen Z Apparel & Streetwear Market](reports/latin-america/brazil/consumer-goods/brazil-gen-z-apparel-and-streetwear-market.md) | Brazil | Consumer Goods and Retail | 2031 |
+| [China Sportswear Market](reports/asia-pacific/china/consumer-goods/china-sports-wear-market.md) | China | Consumer Goods and Retail | 2032 |
+| [India Bicycle Market](reports/asia-pacific/india/automotive/india-bicycle-market.md) | India | Automotive and Mobility | 2031 |
+| [Global Dyson Consumer Appliances Market](reports/global/global/consumer-goods/global-dyson-consumer-appliances-market.md) | Global | Consumer Goods and Appliances | 2032 |
+| [Philippines Home Improvement Market](reports/asia-pacific/philippines/consumer-goods/philippines-home-improvement-market.md) | Philippines | Consumer Goods and Retail | 2032 |
+| [Vietnam Influencer Marketing Platform Market](reports/asia-pacific/vietnam/media-advertising/vietnam-influencer-marketing-platform-market.md) | Vietnam | Media and Advertising | 2031 |
+| [Vietnam Footwear Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-footwear-market.md) | Vietnam | Consumer Goods and Retail | 2031 |
+| [India Printing Industry Market](reports/asia-pacific/india/manufacturing/india-printing-industry-market.md) | India | Manufacturing and Printing | 2032 |
+| [South Africa Online Fashion Retail Market](reports/middle-east-africa/south-africa/consumer-goods/south-africa-online-retail-fashion-market.md) | South Africa | Consumer Goods and Retail | 2032 |
+| [Malaysia OTT Video & Entertainment Market](reports/asia-pacific/malaysia/media-advertising/malaysia-ott-video-entertainment-market.md) | Malaysia | Media and Entertainment | 2032 |
+| [India Rice Market](reports/asia-pacific/india/agriculture/india-rice-market.md) | India | Agriculture and Food | 2032 |
+| [India Confectionery Market](reports/asia-pacific/india/food-beverages/india-confectionery-market.md) | India | Food and Beverages | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

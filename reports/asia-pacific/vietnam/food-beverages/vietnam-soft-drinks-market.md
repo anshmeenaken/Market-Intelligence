@@ -14,7 +14,7 @@ base_value: 5630
 forecast_value: 8360
 forecast_cagr_percent: 6.8
 date_published: "2026-12-09"
-date_modified: "2026-12-09"
+date_modified: "2026-12-21"
 source_url: "https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market"
 layout: "default"
 report_edition: "July 2026"
@@ -24,7 +24,7 @@ report_code: "KR-RPT-V02-00335"
 
 > Growth in price and portfolio mix is becoming as important as the number of liters distributed.
 
-**Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-09 | **Edition:** July 2026 | **Report code:** KR-RPT-V02-00335
+**Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-21 | **Edition:** July 2026 | **Report code:** KR-RPT-V02-00335
 
 <a id="section-executive-summary"></a>
 
@@ -59,6 +59,8 @@ The report's soft-drinks category is a defined beverage market; its 5.10 billion
 <a id="section-market-size-and-annual-forecast"></a>
 
 ## Market size and annual forecast
+
+The page title refers to a 2030 horizon, but the detailed market data and forecast narrative extend to 2031. This briefing follows the detailed forecast series.
 
 | Year | Market value (USD million) | Volume (billion liters) | Status |
 | --- | ---: | ---: | --- |
@@ -125,7 +127,7 @@ The implications for a beverage business are significant. A low-price product ma
 
 ## 2. How the soft drinks tax changes portfolio decisions in Vietnam
 
-Vietnam's amended special consumption tax framework introduces a new tax for qualifying beverages with sugar content above five grams per 100 milliliters. [VOV's coverage of the National Assembly's amended law](https://english.vov.vn/en/politics/domestic/national-assembly-passes-amended-law-on-special-consumption-tax-post1207156.vov) identifies the scheduled rates of 8% from January 2027 and 10% from January 2028. Product classification and statutory exceptions matter; manufacturers should obtain product-specific legal and tax advice.
+Ken Research describes a sugary-drink tax that is expected to affect qualifying products, with rates of 8% in 2027 and 10% in 2028. The report's forecast anticipates reformulation and consumer responses during those years. Businesses should confirm product classification and statutory exceptions with qualified advisers.
 
 This creates several distinct decision paths. A company can investigate reformulation, review the composition of its product portfolio, adjust pack-price architecture or evaluate the amount of tax it can absorb without undermining contribution. A decision should not be based on the assumption that every soft drink faces the same tax treatment or that the entire tax can be passed through at retail.
 
@@ -164,11 +166,10 @@ A route-to-market strategy should compare outlet economics. For a distributor, d
 
 Online distribution has particular potential for multipacks and planned replenishment, but heavy, low-value products can incur substantial delivery costs. An online case sale is not automatically more profitable than a conventional retail sale. Compare net revenue after platform fees, promotion, packaging and last-mile expense. A marketplace may be attractive for discovering a premium product even when routine volume is better served by conventional channels.
 
-The **[Vietnam advertising market research](https://www.kenresearch.com/industry-reports/vietnam-advertising-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** can provide adjacent context for customer acquisition and media spending. Advertising revenue and beverage sales are different market measures and should remain separate.
+According to the **[Vietnam Ice Cream Market research](https://www.kenresearch.com/industry-reports/vietnam-ice-cream-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** provides a separate perspective on impulse purchases and convenience retail. Do not combine its category sales with the soft drinks market.
 
 ---
 
-To keep discovering research-led perspectives on Vietnam's consumer markets, **[add Ken Research as your Preferred Source on Google](https://www.google.com/preferences/source?q=https://www.kenresearch.com/)**.
 
 ---
 
@@ -245,7 +246,7 @@ Ken Research estimates the category's 2025 volume at 5.10 billion liters and for
 
 ### Will Vietnam's sugary-drink tax apply to all beverages?
 
-No. The amended tax framework covers qualifying beverages above the specified sugar threshold, subject to product classification and exceptions. The published rates are 8% from 2027 and 10% from 2028.
+The Ken Research report discusses qualifying sugary beverages rather than all soft drinks. It anticipates rates of 8% from 2027 and 10% from 2028; obtain product-specific advice on classification and exemptions.
 
 ### What is the projected average selling price?
 
@@ -275,7 +276,7 @@ The forecast USD 8.36 billion Vietnam soft drinks market presents a substantial 
 
 ## Source and interpretation notes
 
-- **[Vietnam Soft Drinks Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, market overview and market data chapters, reviewed 2026-12-09.
+- **[Vietnam Soft Drinks Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, market overview and market data chapters, reviewed 2026-12-21.
 - The report's public summary contains inconsistent date labels (including a 2030 projection label in some widgets); the detailed annual series and forward-looking narrative establish the 2025 base and 2031 terminal forecast.
 - The original report is the source for its market estimates. This public briefing provides independent interpretation, not the full paid report. Any derived changes and CAGR are calculations from the displayed rounded values.
 - The sample destination is the link supplied by the original report's download button; actual form operation could not be independently verified.
