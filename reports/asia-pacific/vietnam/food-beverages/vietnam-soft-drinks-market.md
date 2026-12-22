@@ -14,7 +14,7 @@ base_value: 5630
 forecast_value: 8360
 forecast_cagr_percent: 6.8
 date_published: "2026-12-09"
-date_modified: "2026-12-21"
+date_modified: "2026-12-22"
 source_url: "https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market"
 layout: "default"
 report_edition: "July 2026"
@@ -24,7 +24,7 @@ report_code: "KR-RPT-V02-00335"
 
 > Growth in price and portfolio mix is becoming as important as the number of liters distributed.
 
-**Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-21 | **Edition:** July 2026 | **Report code:** KR-RPT-V02-00335
+**Research publisher:** Ken Research | **Market:** Vietnam | **Base year:** 2025 | **Forecast:** 2026-2031 | **Reviewed:** 2026-12-22 | **Edition:** July 2026 | **Report code:** KR-RPT-V02-00335
 
 <a id="section-executive-summary"></a>
 
@@ -86,6 +86,10 @@ Figures are from the publicly accessible Ken Research market data table. The CAG
 ## Market structure and demand signals
 
 The report identifies ready-to-drink tea as the leading product category, bottled water as the fastest-growing product segment and Southeast Vietnam as the leading region. Its average selling price rises from USD 1.104 per liter in 2025 to USD 1.278 in 2031.
+
+The report places RTD tea at 34.2% of physical volume in 2023 (1.594 billion liters). Its 2025 modeled carbonated segment share is 18%, while premium products account for 20% on the report's modeled segmentation basis. These are different segmentation dimensions and should not be added together. Full segment shares are not publicly displayed.
+
+Vietnam ranks third by 2025 market value among the five selected Southeast Asian peers in the report. Its forecast growth of 6.8% exceeds Thailand's 4.8% and Malaysia's 4.9%. For regional manufacturers, this supports testing incremental capacity against local distribution economics rather than assuming that the largest market necessarily offers the fastest growth.
 
 <a id="section-commercial-implications-and-competitive-priorities"></a>
 
@@ -160,16 +164,13 @@ Category comparisons should use the same measurement period and valuation basis.
 
 ## 4. Traditional trade, modern retail and online beverage distribution
 
-The report estimates a modern channel share of 40% in 2025. The remaining market should not be dismissed simply because modern stores and digital channels have more visible data. Independent outlets can provide access to routine neighborhood purchases and local consumption occasions.
+The report models combined modern retail and e-commerce share rising from 40% in 2025 to 58% in 2031. Applying these shares to the rounded market forecasts implies approximately USD 2.25 billion and USD 4.85 billion respectively, an illustrative increase of USD 2.60 billion. This is a channel-mix calculation, not a separate forecast of online sales. The remaining market should not be dismissed simply because modern stores and digital channels have more visible data. Independent outlets can provide access to routine neighborhood purchases and local consumption occasions.
 
 A route-to-market strategy should compare outlet economics. For a distributor, deliveries to many low-volume outlets can be expensive if orders are small and distances are long. Dense routes may improve vehicle utilization, delivery productivity and availability. Larger retailers can support more concentrated deliveries but may require formal commercial terms, promotional participation and different inventory service levels.
 
 Online distribution has particular potential for multipacks and planned replenishment, but heavy, low-value products can incur substantial delivery costs. An online case sale is not automatically more profitable than a conventional retail sale. Compare net revenue after platform fees, promotion, packaging and last-mile expense. A marketplace may be attractive for discovering a premium product even when routine volume is better served by conventional channels.
 
-According to the **[Vietnam Ice Cream Market research](https://www.kenresearch.com/industry-reports/vietnam-ice-cream-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** provides a separate perspective on impulse purchases and convenience retail. Do not combine its category sales with the soft drinks market.
-
----
-
+The **[Vietnam Ice Cream Market research](https://www.kenresearch.com/industry-reports/vietnam-ice-cream-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** provides a separate perspective on impulse purchases and convenience retail. Do not combine its category sales with the soft drinks market.
 
 ---
 
@@ -206,11 +207,11 @@ Manufacturers with established national distribution networks have different str
 | Innovation | Repeat purchase after initial launch |
 | Regulatory readiness | Product-specific formulation and compliance |
 
-The accessible report does not provide a complete verifiable share for every manufacturer. An independently useful benchmark should specify the relevant product universe, channel, geography and period. Product-specific sales estimates should be identified as estimates rather than presented as audited revenue.
+Ken Research's public company profiles identify Suntory PepsiCo Vietnam Beverage (23%), Coca-Cola Beverages Vietnam (18%), Tan Hiep Phat Group (14%), URC Vietnam (9%) and TCP Vietnam (7%). These are publisher estimates, not audited company disclosures. Together they represent 71% on the displayed share basis. The report identifies 145 participants overall.
+
+For a challenger, the distinction is between competing with diversified bottlers across multiple consumption occasions and targeting a narrower tea or energy-drink niche. A regional launch can test outlet productivity before committing to nationwide distribution. An independently useful benchmark should specify the relevant product universe, channel, geography and period. Product-specific sales estimates should be identified as estimates rather than presented as audited revenue.
 
 If you would like to explore competitor distribution networks, price positioning and channel performance, **[request Ken Research Competition Benchmarking](https://www.kenresearch.com/custom-form?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**.
-
-**[Request the Vietnam Soft Drinks Market sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for the underlying market forecast and segmentation.
 
 <a id="section-7-strategic-growth-opportunities-for-manufacturers-and-distributors"></a>
 
@@ -262,8 +263,6 @@ The forecast combines higher physical consumption with increasing blended sellin
 
 The forecast USD 8.36 billion Vietnam soft drinks market presents a substantial opportunity, but portfolio choices, regulatory preparation and route economics will determine how individual manufacturers participate in that growth.
 
-**[Explore the Vietnam Soft Drinks Market forecast and request a sample report](https://www.kenresearch.com/sample-report/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)** for a deeper view of the underlying research.
-
 <a id="section-related-research"></a>
 
 ## Related research
@@ -275,7 +274,7 @@ The forecast USD 8.36 billion Vietnam soft drinks market presents a substantial 
 
 ## Source and interpretation notes
 
-- **[Vietnam Soft Drinks Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, market overview and market data chapters, reviewed 2026-12-21.
+- **[Vietnam Soft Drinks Market research and forecast by Ken Research](https://www.kenresearch.com/industry-reports/vietnam-soft-drinks-market?utm_source=SEO&utm_medium=Referral&utm_campaign=Vansh)**, market overview and market data chapters, reviewed 2026-12-22.
 - The report's public summary contains inconsistent date labels (including a 2030 projection label in some widgets); the detailed annual series and forward-looking narrative establish the 2025 base and 2031 terminal forecast.
 - The original report is the source for its market estimates. This public briefing provides independent interpretation, not the full paid report. Any derived changes and CAGR are calculations from the displayed rounded values.
 - The sample destination is the link supplied by the original report's download button; actual form operation could not be independently verified.
