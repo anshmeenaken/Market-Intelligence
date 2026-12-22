@@ -75,6 +75,36 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Malaysia OTT Video & Entertainment Market](reports/asia-pacific/malaysia/media-advertising/malaysia-ott-video-entertainment-market.md) | Malaysia | Media and Entertainment | 2032 |
 | [India Rice Market](reports/asia-pacific/india/agriculture/india-rice-market.md) | India | Agriculture and Food | 2032 |
 | [India Confectionery Market](reports/asia-pacific/india/food-beverages/india-confectionery-market.md) | India | Food and Beverages | 2031 |
+| [Germany Furniture Market](reports/europe/germany/consumer-goods/germany-furniture-market.md) | Germany | Consumer Goods and Retail | 2031 |
+| [Saudi Arabia Industrial Robotics Market](reports/middle-east-africa/saudi-arabia/manufacturing/saudi-arabia-industrial-robotics-market.md) | Saudi Arabia | Industrial Automation and Manufacturing | 2030 |
+| [Malaysia Used Smartphone Market](reports/asia-pacific/malaysia/consumer-goods/malaysia-used-smartphone-market.md) | Malaysia | Consumer Electronics and Retail | 2032 |
+| [Indonesia Skin Care Products Market](reports/asia-pacific/indonesia/consumer-goods/indonesia-skin-care-products-market.md) | Indonesia | Consumer Goods and Personal Care | 2032 |
+| [Philippines Online Lending and Digital Credit Market](reports/asia-pacific/philippines/financial-services/philippines-online-lending-and-digital-credit-market.md) | Philippines | Financial Services | 2032 |
+| [Philippines Digital Travel and Tourism Market](reports/asia-pacific/philippines/travel-hospitality/philippines-digital-travel-and-tourism-market.md) | Philippines | Travel and Hospitality | 2032 |
+| [Vietnam Air Cargo Market](reports/asia-pacific/vietnam/logistics/vietnam-air-cargo-market.md) | Vietnam | Logistics and Transportation | 2032 |
+| [India Soft Drinks Market](reports/asia-pacific/india/food-beverages/india-soft-drinks-market.md) | India | Food and Beverages | 2032 |
+| [Philippines Cold Chain Market](reports/asia-pacific/philippines/logistics/philippines-cold-chain-market.md) | Philippines | Logistics and Transportation | 2031 |
+| [Indonesia Feminine Hygiene Market](reports/asia-pacific/indonesia/consumer-goods/indonesia-feminine-hygiene-market.md) | Indonesia | Consumer Goods and Personal Care | 2032 |
+| [Indonesia Pet Care Market](reports/asia-pacific/indonesia/consumer-goods/indonesia-pet-care-market.md) | Indonesia | Consumer Goods and Retail | 2032 |
+| [India Watch Market](reports/asia-pacific/india/consumer-goods/india-watch-market.md) | India | Consumer Goods and Retail | 2032 |
+| [Singapore Logistics Market](reports/asia-pacific/singapore/logistics/singapore-logistics-market.md) | Singapore | Logistics and Transportation | 2032 |
+| [Nigeria E-Commerce and Online Retail Market](reports/middle-east-africa/nigeria/consumer-goods/nigeria-e-commerce-and-online-retail-market.md) | Nigeria | Consumer Goods and Retail | 2031 |
+| [Global OLED Panel Market](reports/global/global/technology/global-oled-panel-market.md) | Global | Technology and Electronics | 2031 |
+| [Vietnam Online Education Market](reports/asia-pacific/vietnam/education/vietnam-online-education-market.md) | Vietnam | Education and Training | 2031 |
+| [Japan Elderly Care Robotics Market](reports/asia-pacific/japan/healthcare-biotechnology/japan-robotics-in-elderly-care-market.md) | Japan | Healthcare and Biotechnology | 2031 |
+| [Australia Modular Construction Market](reports/asia-pacific/australia/construction/australia-modular-construction-market.md) | Australia | Construction and Infrastructure | 2031 |
+| [India Bread Market](reports/asia-pacific/india/food-beverages/india-bread-market.md) | India | Food and Beverages | 2031 |
+| [Myanmar Courier, Express and Parcel Market](reports/asia-pacific/myanmar/logistics/myanmar-courier-express-and-parcel-market.md) | Myanmar | Logistics and Transportation | 2032 |
+| [India Pharmaceutical Market](reports/asia-pacific/india/healthcare-biotechnology/india-pharmaceutical-market.md) | India | Healthcare and Biotechnology | 2031 |
+| [India Beauty Salon Market](reports/asia-pacific/india/consumer-goods/india-beauty-salon-market.md) | India | Consumer Goods and Personal Care | 2031 |
+| [Global Online Food Delivery Market](reports/global/global/food-beverages/global-online-food-delivery-market.md) | Global | Food and Beverages | 2032 |
+| [Indonesia Generic Pharmaceuticals Market](reports/asia-pacific/indonesia/healthcare-biotechnology/indonesia-generic-pharmaceuticals-market.md) | Indonesia | Healthcare and Biotechnology | 2031 |
+| [Philippines Electric Two-Wheeler Market](reports/asia-pacific/philippines/automotive/philippines-ev-two-wheelers-market.md) | Philippines | Automotive and Mobility | 2031 |
+| [Indonesia Gaming Market](reports/asia-pacific/indonesia/media-advertising/indonesia-gaming-market.md) | Indonesia | Media and Entertainment | 2031 |
+| [Indonesia Industrial Wastewater Treatment Market](reports/asia-pacific/indonesia/manufacturing/indonesia-industrial-wastewater-treatment-market.md) | Indonesia | Industrial Technology and Environmental Services | 2032 |
+| [Japan Data Center Market](reports/asia-pacific/japan/technology/japan-data-center-market.md) | Japan | Technology and Digital Infrastructure | 2031 |
+| [Saudi Arabia Beauty and Personal Care Market](reports/middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-beauty-and-personal-care-market.md) | Saudi Arabia | Consumer Goods and Personal Care | 2032 |
+| [Global Liquefied Petroleum Gas (LPG) Market](reports/global/global/chemicals/global-liquefied-petroleum-gas-market.md) | Global | Energy and Chemicals | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
