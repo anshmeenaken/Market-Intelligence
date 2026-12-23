@@ -101,5 +101,34 @@ Browse published market research by region, geography and industry. Figures are 
 | [Saudi Arabia Beauty and Personal Care Market](middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-beauty-and-personal-care-market.md) | Saudi Arabia | Consumer Goods and Personal Care | 2032 |
 | [Global Liquefied Petroleum Gas (LPG) Market](global/global/chemicals/global-liquefied-petroleum-gas-market.md) | Global | Energy and Chemicals | 2031 |
 | [Global Automotive Market](global/global/automotive/global-automotive-market.md) | Global | Automotive and Mobility | 2032 |
+| [Indonesia Natural Personal Care Market](asia-pacific/indonesia/consumer-goods/indonesia-natural-personal-care-market.md) | Indonesia | Consumer Goods and Personal Care | 2032 |
+| [Myanmar Telecom Market](asia-pacific/myanmar/technology/myanmar-telecom-market.md) | Myanmar | Technology and Telecommunications | 2031 |
+| [Germany Digital Advertising and Influencer Marketing Market](europe/germany/media-advertising/germany-digital-advertising-and-influencer-marketing-market.md) | Germany | Media and Advertising | 2032 |
+| [Indonesia Life Insurance Market](asia-pacific/indonesia/financial-services/indonesia-life-insurance-market.md) | Indonesia | Insurance and Financial Services | 2032 |
+| [India Fleet Management Consulting Market](asia-pacific/india/automotive/india-fleet-management-consulting-market.md) | India | Automotive and Mobility | 2032 |
+| [Global Real Estate Market](global/global/construction/global-real-estate-market.md) | Global | Real Estate and Construction | 2031 |
+| [India Feminine Hygiene Market](asia-pacific/india/consumer-goods/india-female-hygiene-market.md) | India | Consumer Goods and Personal Care | 2032 |
+| [Global Aluminum Market](global/global/chemicals/global-aluminum-market.md) | Global | Energy and Chemicals | 2031 |
+| [India Life Insurance Market](asia-pacific/india/financial-services/india-life-insurance-market.md) | India | Insurance and Financial Services | 2031 |
+| [Indonesia Detergent Market](asia-pacific/indonesia/consumer-goods/indonesia-detergent-market.md) | Indonesia | Consumer Goods and Retail | 2030 |
+| [Saudi Arabia Cafe Market](middle-east-africa/saudi-arabia/food-beverages/saudi-arabia-cafe-market.md) | Saudi Arabia | Food and Beverages | 2032 |
+| [UAE Digital Advertising Market](middle-east-africa/uae/media-advertising/uae-digital-advertising-market.md) | UAE | Media and Advertising | 2032 |
+| [Indonesia Aromatherapy Market](asia-pacific/indonesia/consumer-goods/indonesia-aromatherapy-market.md) | Indonesia | Consumer Goods and Personal Care | 2032 |
+| [Vietnam Consumer Packaged Goods (CPG) Market](asia-pacific/vietnam/consumer-goods/vietnam-consumer-packaged-goods-cpg-market.md) | Vietnam | Consumer Goods and Retail | 2032 |
+| [KSA Health Insurance Market](middle-east-africa/saudi-arabia/financial-services/ksa-health-insurance-market.md) | Saudi Arabia | Insurance and Financial Services | 2031 |
+| [Thailand Freight Forwarding Market](asia-pacific/thailand/logistics/thailand-freight-forwarding-market.md) | Thailand | Logistics and Warehousing | 2031 |
+| [India Pet Market](asia-pacific/india/consumer-goods/india-pet-market.md) | India | Consumer Goods and Retail | 2032 |
+| [India Electronic Health Records (EHR) Market](asia-pacific/india/healthcare-biotechnology/india-ehr-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [Thailand Used Car Market](asia-pacific/thailand/automotive/thailand-used-car-market.md) | Thailand | Automotive and Mobility | 2031 |
+| [UK Health and Fitness Clubs Market](europe/united-kingdom/consumer-goods/uk-health-and-fitness-clubs-market.md) | United Kingdom | Consumer Goods and Retail | 2031 |
+| [India Non-Alcoholic Beverages Market](asia-pacific/india/food-beverages/india-non-alcoholic-beverages-market.md) | India | Food and Beverages | 2031 |
+| [Philippines Retail Industry Market](asia-pacific/philippines/consumer-goods/philippines-retail-industry-market.md) | Philippines | Consumer Goods and Retail | 2030 |
+| [Saudi Arabia Logistics Market](middle-east-africa/saudi-arabia/logistics/saudi-arabia-logistics-market.md) | Saudi Arabia | Logistics and Warehousing | 2031 |
+| [Indonesia Luggage and Bags Market](asia-pacific/indonesia/consumer-goods/indonesia-luggage-and-bags-market.md) | Indonesia | Consumer Goods and Retail | 2032 |
+| [Indonesia Digital Payments Market](asia-pacific/indonesia/financial-services/indonesia-digital-payments-market.md) | Indonesia | Financial Services | 2031 |
+| [India Cheese Market](asia-pacific/india/food-beverages/india-cheese-market.md) | India | Food and Beverages | 2031 |
+| [USA E-Bike Market](north-america/united-states/automotive/usa-e-bike-market.md) | United States | Automotive and Mobility | 2031 |
+| [New Zealand Modular Construction Market](asia-pacific/new-zealand/construction/new-zealand-modular-construction-market.md) | New Zealand | Manufacturing and Construction | 2031 |
+| [Malaysia Education Market](asia-pacific/malaysia/education/malaysia-education-market.md) | Malaysia | Education and Training | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
