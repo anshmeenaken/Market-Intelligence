@@ -105,6 +105,7 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Japan Data Center Market](reports/asia-pacific/japan/technology/japan-data-center-market.md) | Japan | Technology and Digital Infrastructure | 2031 |
 | [Saudi Arabia Beauty and Personal Care Market](reports/middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-beauty-and-personal-care-market.md) | Saudi Arabia | Consumer Goods and Personal Care | 2032 |
 | [Global Liquefied Petroleum Gas (LPG) Market](reports/global/global/chemicals/global-liquefied-petroleum-gas-market.md) | Global | Energy and Chemicals | 2031 |
+| [Global Automotive Market](reports/global/global/automotive/global-automotive-market.md) | Global | Automotive and Mobility | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

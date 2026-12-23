@@ -100,5 +100,6 @@ Browse published market research by region, geography and industry. Figures are 
 | [Japan Data Center Market](asia-pacific/japan/technology/japan-data-center-market.md) | Japan | Technology and Digital Infrastructure | 2031 |
 | [Saudi Arabia Beauty and Personal Care Market](middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-beauty-and-personal-care-market.md) | Saudi Arabia | Consumer Goods and Personal Care | 2032 |
 | [Global Liquefied Petroleum Gas (LPG) Market](global/global/chemicals/global-liquefied-petroleum-gas-market.md) | Global | Energy and Chemicals | 2031 |
+| [Global Automotive Market](global/global/automotive/global-automotive-market.md) | Global | Automotive and Mobility | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
