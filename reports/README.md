@@ -154,5 +154,13 @@ Browse published market research by region, geography and industry. Figures are 
 | [Vietnam Stainless Steel Cookware Market](asia-pacific/vietnam/consumer-goods/vietnam-stainless-steel-cookware-market.md) | Vietnam | Consumer Goods and Retail | 2032 |
 | [Australia Assets Under Management Market](asia-pacific/australia/financial-services/australia-assets-under-management-market.md) | Australia | Financial Services and Asset Management | 2031 |
 | [New Zealand Green Coffee Market](asia-pacific/new-zealand/food-beverages/new-zealand-green-coffee-market.md) | New Zealand | Food and Beverages | 2031 |
+| [China Baby Food and Infant Formula Market](asia-pacific/china/consumer-goods/china-baby-food-and-infant-formula-market.md) | China | Consumer Goods and Retail | 2032 |
+| [India Kids Apparel Market](asia-pacific/india/consumer-goods/india-kids-apparel-market.md) | India | Consumer Goods and Retail | 2032 |
+| [Thailand Veterinary Pharmaceuticals Market](asia-pacific/thailand/agriculture/thailand-veterinary-pharmaceuticals-market.md) | Thailand | Agriculture and Animal Care | 2032 |
+| [Saudi Arabia On-Demand Home Services Market](middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-on-demand-home-services-market.md) | Saudi Arabia | Consumer Services and Household Support | 2032 |
+| [KSA Food Delivery Market](middle-east-africa/saudi-arabia/food-beverages/ksa-food-delivery-market.md) | Saudi Arabia | Food and Beverages | 2031 |
+| [UK Luxury Hotels & Resorts Market](europe/united-kingdom/travel-hospitality/uk-luxury-hotels-resorts-market.md) | United Kingdom | Travel and Hospitality | 2030 |
+| [Thailand Drone Tech for Agriculture Market](asia-pacific/thailand/agriculture/thailand-drone-tech-for-agriculture-market.md) | Thailand | Agriculture and Animal Care | 2030 |
+| [Vietnam Processed Meat Market](asia-pacific/vietnam/food-beverages/vietnam-processed-meat-market.md) | Vietnam | Food and Beverages | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
