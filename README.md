@@ -154,6 +154,11 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [India Corporate Wellness Market](reports/asia-pacific/india/healthcare-biotechnology/india-corporate-wellness-market.md) | India | Healthcare and Biotechnology | 2032 |
 | [UAE LED Lighting Market](reports/middle-east-africa/uae/manufacturing/uae-led-lighting-market.md) | UAE | Manufacturing and Construction | 2032 |
 | [Vietnam Classifieds and Job Portals Market](reports/asia-pacific/vietnam/education/vietnam-classifieds-and-job-portals-market.md) | Vietnam | Education and Recruitment | 2031 |
+| [Vietnam Digital Advertising and AdTech Market](reports/asia-pacific/vietnam/media-advertising/vietnam-digital-advertising-and-adtech-market.md) | Vietnam | Media and Advertising | 2031 |
+| [Vietnam Anti-Aging Products Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-anti-aging-products-market.md) | Vietnam | Consumer Goods and Personal Care | 2031 |
+| [Vietnam Stainless Steel Cookware Market](reports/asia-pacific/vietnam/consumer-goods/vietnam-stainless-steel-cookware-market.md) | Vietnam | Consumer Goods and Retail | 2032 |
+| [Australia Assets Under Management Market](reports/asia-pacific/australia/financial-services/australia-assets-under-management-market.md) | Australia | Financial Services and Asset Management | 2031 |
+| [New Zealand Green Coffee Market](reports/asia-pacific/new-zealand/food-beverages/new-zealand-green-coffee-market.md) | New Zealand | Food and Beverages | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

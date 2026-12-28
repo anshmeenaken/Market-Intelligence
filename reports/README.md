@@ -149,5 +149,10 @@ Browse published market research by region, geography and industry. Figures are 
 | [India Corporate Wellness Market](asia-pacific/india/healthcare-biotechnology/india-corporate-wellness-market.md) | India | Healthcare and Biotechnology | 2032 |
 | [UAE LED Lighting Market](middle-east-africa/uae/manufacturing/uae-led-lighting-market.md) | UAE | Manufacturing and Construction | 2032 |
 | [Vietnam Classifieds and Job Portals Market](asia-pacific/vietnam/education/vietnam-classifieds-and-job-portals-market.md) | Vietnam | Education and Recruitment | 2031 |
+| [Vietnam Digital Advertising and AdTech Market](asia-pacific/vietnam/media-advertising/vietnam-digital-advertising-and-adtech-market.md) | Vietnam | Media and Advertising | 2031 |
+| [Vietnam Anti-Aging Products Market](asia-pacific/vietnam/consumer-goods/vietnam-anti-aging-products-market.md) | Vietnam | Consumer Goods and Personal Care | 2031 |
+| [Vietnam Stainless Steel Cookware Market](asia-pacific/vietnam/consumer-goods/vietnam-stainless-steel-cookware-market.md) | Vietnam | Consumer Goods and Retail | 2032 |
+| [Australia Assets Under Management Market](asia-pacific/australia/financial-services/australia-assets-under-management-market.md) | Australia | Financial Services and Asset Management | 2031 |
+| [New Zealand Green Coffee Market](asia-pacific/new-zealand/food-beverages/new-zealand-green-coffee-market.md) | New Zealand | Food and Beverages | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
