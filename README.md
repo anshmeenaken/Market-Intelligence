@@ -167,6 +167,13 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [UK Luxury Hotels & Resorts Market](reports/europe/united-kingdom/travel-hospitality/uk-luxury-hotels-resorts-market.md) | United Kingdom | Travel and Hospitality | 2030 |
 | [Thailand Drone Tech for Agriculture Market](reports/asia-pacific/thailand/agriculture/thailand-drone-tech-for-agriculture-market.md) | Thailand | Agriculture and Animal Care | 2030 |
 | [Vietnam Processed Meat Market](reports/asia-pacific/vietnam/food-beverages/vietnam-processed-meat-market.md) | Vietnam | Food and Beverages | 2031 |
+| [Vietnam Floriculture Market](reports/asia-pacific/vietnam/agriculture/vietnam-floriculture-market.md) | Vietnam | Agriculture and Animal Care | 2031 |
+| [Nigeria Digital Health and Telemedicine Market](reports/middle-east-africa/nigeria/healthcare-biotechnology/nigeria-digital-health-and-telemedicine-market.md) | Nigeria | Healthcare and Digital Health | 2031 |
+| [India Bubble Tea Market](reports/asia-pacific/india/food-beverages/india-bubble-tea-market.md) | India | Food and Beverages | 2032 |
+| [Indonesia Alcoholic Beverages Market](reports/asia-pacific/indonesia/food-beverages/indonesia-alcoholic-beverages-market.md) | Indonesia | Food and Beverages | 2031 |
+| [Indonesia Animal Feed Market](reports/asia-pacific/indonesia/agriculture/indonesia-animal-feed-market.md) | Indonesia | Agriculture and Animal Care | 2032 |
+| [Global Fast Food and Quick Service Restaurants Market](reports/global/global/food-beverages/global-fast-food-quick-services-restaurants-market.md) | Global | Food and Beverages | 2031 |
+| [Global Hair Care Products Market](reports/global/global/consumer-goods/global-hair-care-products-market.md) | Global | Consumer Goods and Personal Care | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

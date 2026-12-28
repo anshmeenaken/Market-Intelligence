@@ -162,5 +162,12 @@ Browse published market research by region, geography and industry. Figures are 
 | [UK Luxury Hotels & Resorts Market](europe/united-kingdom/travel-hospitality/uk-luxury-hotels-resorts-market.md) | United Kingdom | Travel and Hospitality | 2030 |
 | [Thailand Drone Tech for Agriculture Market](asia-pacific/thailand/agriculture/thailand-drone-tech-for-agriculture-market.md) | Thailand | Agriculture and Animal Care | 2030 |
 | [Vietnam Processed Meat Market](asia-pacific/vietnam/food-beverages/vietnam-processed-meat-market.md) | Vietnam | Food and Beverages | 2031 |
+| [Vietnam Floriculture Market](asia-pacific/vietnam/agriculture/vietnam-floriculture-market.md) | Vietnam | Agriculture and Animal Care | 2031 |
+| [Nigeria Digital Health and Telemedicine Market](middle-east-africa/nigeria/healthcare-biotechnology/nigeria-digital-health-and-telemedicine-market.md) | Nigeria | Healthcare and Digital Health | 2031 |
+| [India Bubble Tea Market](asia-pacific/india/food-beverages/india-bubble-tea-market.md) | India | Food and Beverages | 2032 |
+| [Indonesia Alcoholic Beverages Market](asia-pacific/indonesia/food-beverages/indonesia-alcoholic-beverages-market.md) | Indonesia | Food and Beverages | 2031 |
+| [Indonesia Animal Feed Market](asia-pacific/indonesia/agriculture/indonesia-animal-feed-market.md) | Indonesia | Agriculture and Animal Care | 2032 |
+| [Global Fast Food and Quick Service Restaurants Market](global/global/food-beverages/global-fast-food-quick-services-restaurants-market.md) | Global | Food and Beverages | 2031 |
+| [Global Hair Care Products Market](global/global/consumer-goods/global-hair-care-products-market.md) | Global | Consumer Goods and Personal Care | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
