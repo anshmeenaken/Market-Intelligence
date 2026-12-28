@@ -144,5 +144,10 @@ Browse published market research by region, geography and industry. Figures are 
 | [Thailand Chocolate Market](asia-pacific/thailand/food-beverages/thailand-chocolate-market.md) | Thailand | Food and Beverages | 2032 |
 | [Saudi Arabia Furniture & Home Furnishings Market](middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-furniture-home-furnishings-market.md) | Saudi Arabia | Consumer Goods and Home Furnishings | 2031 |
 | [China Aerospace Market](asia-pacific/china/aviation/china-aerospace-market.md) | China | Aerospace and Aviation | 2032 |
+| [India Fruit Market](asia-pacific/india/agriculture/india-fruit-market.md) | India | Agriculture and Animal Care | 2032 |
+| [India Agritech Market](asia-pacific/india/agriculture/india-agritech-market.md) | India | Agriculture and Animal Care | 2031 |
+| [India Corporate Wellness Market](asia-pacific/india/healthcare-biotechnology/india-corporate-wellness-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [UAE LED Lighting Market](middle-east-africa/uae/manufacturing/uae-led-lighting-market.md) | UAE | Manufacturing and Construction | 2032 |
+| [Vietnam Classifieds and Job Portals Market](asia-pacific/vietnam/education/vietnam-classifieds-and-job-portals-market.md) | Vietnam | Education and Recruitment | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

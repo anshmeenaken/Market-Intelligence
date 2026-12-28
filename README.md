@@ -149,6 +149,11 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Thailand Chocolate Market](reports/asia-pacific/thailand/food-beverages/thailand-chocolate-market.md) | Thailand | Food and Beverages | 2032 |
 | [Saudi Arabia Furniture & Home Furnishings Market](reports/middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-furniture-home-furnishings-market.md) | Saudi Arabia | Consumer Goods and Home Furnishings | 2031 |
 | [China Aerospace Market](reports/asia-pacific/china/aviation/china-aerospace-market.md) | China | Aerospace and Aviation | 2032 |
+| [India Fruit Market](reports/asia-pacific/india/agriculture/india-fruit-market.md) | India | Agriculture and Animal Care | 2032 |
+| [India Agritech Market](reports/asia-pacific/india/agriculture/india-agritech-market.md) | India | Agriculture and Animal Care | 2031 |
+| [India Corporate Wellness Market](reports/asia-pacific/india/healthcare-biotechnology/india-corporate-wellness-market.md) | India | Healthcare and Biotechnology | 2032 |
+| [UAE LED Lighting Market](reports/middle-east-africa/uae/manufacturing/uae-led-lighting-market.md) | UAE | Manufacturing and Construction | 2032 |
+| [Vietnam Classifieds and Job Portals Market](reports/asia-pacific/vietnam/education/vietnam-classifieds-and-job-portals-market.md) | Vietnam | Education and Recruitment | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
