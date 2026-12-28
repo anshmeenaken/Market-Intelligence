@@ -135,6 +135,11 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [USA E-Bike Market](reports/north-america/united-states/automotive/usa-e-bike-market.md) | United States | Automotive and Mobility | 2031 |
 | [New Zealand Modular Construction Market](reports/asia-pacific/new-zealand/construction/new-zealand-modular-construction-market.md) | New Zealand | Manufacturing and Construction | 2031 |
 | [Malaysia Education Market](reports/asia-pacific/malaysia/education/malaysia-education-market.md) | Malaysia | Education and Training | 2031 |
+| [Australia Social Commerce Market](reports/asia-pacific/australia/consumer-goods/australia-social-commerce-market.md) | Australia | Consumer Goods and Retail | 2032 |
+| [India LPG Market](reports/asia-pacific/india/chemicals/india-lpg-market.md) | India | Energy and Chemicals | 2032 |
+| [India Plastic Recycling Market](reports/asia-pacific/india/chemicals/india-plastic-recycling-market.md) | India | Chemicals and Materials | 2032 |
+| [Indonesia Data Center Market Size, Growth and Forecast to 2032 | Ken Research](reports/asia-pacific/indonesia/technology/indonesia-data-center-market.md) | Indonesia | Technology and Telecom | 2032 |
+| [South Africa Digital Education and E-Learning Market](reports/middle-east-africa/south-africa/education/south-africa-digital-education-and-e-learning-market.md) | South Africa | Education and Training | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).

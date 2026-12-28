@@ -130,5 +130,10 @@ Browse published market research by region, geography and industry. Figures are 
 | [USA E-Bike Market](north-america/united-states/automotive/usa-e-bike-market.md) | United States | Automotive and Mobility | 2031 |
 | [New Zealand Modular Construction Market](asia-pacific/new-zealand/construction/new-zealand-modular-construction-market.md) | New Zealand | Manufacturing and Construction | 2031 |
 | [Malaysia Education Market](asia-pacific/malaysia/education/malaysia-education-market.md) | Malaysia | Education and Training | 2031 |
+| [Australia Social Commerce Market](asia-pacific/australia/consumer-goods/australia-social-commerce-market.md) | Australia | Consumer Goods and Retail | 2032 |
+| [India LPG Market](asia-pacific/india/chemicals/india-lpg-market.md) | India | Energy and Chemicals | 2032 |
+| [India Plastic Recycling Market](asia-pacific/india/chemicals/india-plastic-recycling-market.md) | India | Chemicals and Materials | 2032 |
+| [Indonesia Data Center Market Size, Growth and Forecast to 2032 | Ken Research](asia-pacific/indonesia/technology/indonesia-data-center-market.md) | Indonesia | Technology and Telecom | 2032 |
+| [South Africa Digital Education and E-Learning Market](middle-east-africa/south-africa/education/south-africa-digital-education-and-e-learning-market.md) | South Africa | Education and Training | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
