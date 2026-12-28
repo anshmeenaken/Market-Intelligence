@@ -135,5 +135,14 @@ Browse published market research by region, geography and industry. Figures are 
 | [India Plastic Recycling Market](asia-pacific/india/chemicals/india-plastic-recycling-market.md) | India | Chemicals and Materials | 2032 |
 | [Indonesia Data Center Market Size, Growth and Forecast to 2032 | Ken Research](asia-pacific/indonesia/technology/indonesia-data-center-market.md) | Indonesia | Technology and Telecom | 2032 |
 | [South Africa Digital Education and E-Learning Market](middle-east-africa/south-africa/education/south-africa-digital-education-and-e-learning-market.md) | South Africa | Education and Training | 2032 |
+| [Global Menswear Market](global/global/consumer-goods/global-menswear-market.md) | Global | Consumer Goods and Retail | 2032 |
+| [Indonesia Furniture & Modern Interiors Market](asia-pacific/indonesia/consumer-goods/indonesia-furniture-and-modern-interiors-market.md) | Indonesia | Consumer Goods and Home Furnishings | 2032 |
+| [Indonesia Mattress and Sleep Economy Market](asia-pacific/indonesia/consumer-goods/indonesia-mattress-and-sleep-economy-market.md) | Indonesia | Consumer Goods and Home Furnishings | 2032 |
+| [Bangladesh Rice Market](asia-pacific/bangladesh/agriculture/bangladesh-rice-market.md) | Bangladesh | Agriculture and Animal Care | 2031 |
+| [Oman Facility Management Market](middle-east-africa/oman/manufacturing/oman-facility-management-market.md) | Oman | Manufacturing and Construction | 2031 |
+| [Thailand Animal Health and Veterinary Market](asia-pacific/thailand/agriculture/thailand-animal-health-and-veterinary-market.md) | Thailand | Agriculture and Animal Care | 2030 |
+| [Thailand Chocolate Market](asia-pacific/thailand/food-beverages/thailand-chocolate-market.md) | Thailand | Food and Beverages | 2032 |
+| [Saudi Arabia Furniture & Home Furnishings Market](middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-furniture-home-furnishings-market.md) | Saudi Arabia | Consumer Goods and Home Furnishings | 2031 |
+| [China Aerospace Market](asia-pacific/china/aviation/china-aerospace-market.md) | China | Aerospace and Aviation | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).

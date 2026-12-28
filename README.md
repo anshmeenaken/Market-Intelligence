@@ -140,6 +140,15 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [India Plastic Recycling Market](reports/asia-pacific/india/chemicals/india-plastic-recycling-market.md) | India | Chemicals and Materials | 2032 |
 | [Indonesia Data Center Market Size, Growth and Forecast to 2032 | Ken Research](reports/asia-pacific/indonesia/technology/indonesia-data-center-market.md) | Indonesia | Technology and Telecom | 2032 |
 | [South Africa Digital Education and E-Learning Market](reports/middle-east-africa/south-africa/education/south-africa-digital-education-and-e-learning-market.md) | South Africa | Education and Training | 2032 |
+| [Global Menswear Market](reports/global/global/consumer-goods/global-menswear-market.md) | Global | Consumer Goods and Retail | 2032 |
+| [Indonesia Furniture & Modern Interiors Market](reports/asia-pacific/indonesia/consumer-goods/indonesia-furniture-and-modern-interiors-market.md) | Indonesia | Consumer Goods and Home Furnishings | 2032 |
+| [Indonesia Mattress and Sleep Economy Market](reports/asia-pacific/indonesia/consumer-goods/indonesia-mattress-and-sleep-economy-market.md) | Indonesia | Consumer Goods and Home Furnishings | 2032 |
+| [Bangladesh Rice Market](reports/asia-pacific/bangladesh/agriculture/bangladesh-rice-market.md) | Bangladesh | Agriculture and Animal Care | 2031 |
+| [Oman Facility Management Market](reports/middle-east-africa/oman/manufacturing/oman-facility-management-market.md) | Oman | Manufacturing and Construction | 2031 |
+| [Thailand Animal Health and Veterinary Market](reports/asia-pacific/thailand/agriculture/thailand-animal-health-and-veterinary-market.md) | Thailand | Agriculture and Animal Care | 2030 |
+| [Thailand Chocolate Market](reports/asia-pacific/thailand/food-beverages/thailand-chocolate-market.md) | Thailand | Food and Beverages | 2032 |
+| [Saudi Arabia Furniture & Home Furnishings Market](reports/middle-east-africa/saudi-arabia/consumer-goods/saudi-arabia-furniture-home-furnishings-market.md) | Saudi Arabia | Consumer Goods and Home Furnishings | 2031 |
+| [China Aerospace Market](reports/asia-pacific/china/aviation/china-aerospace-market.md) | China | Aerospace and Aviation | 2032 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
