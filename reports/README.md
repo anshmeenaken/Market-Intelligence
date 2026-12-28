@@ -175,5 +175,10 @@ Browse published market research by region, geography and industry. Figures are 
 | [Brazil EV Charging Networks Market](latin-america/brazil/automotive/brazil-ev-charging-networks-market.md) | Brazil | Automotive and Electric Mobility | 2032 |
 | [Hong Kong Quick Service Restaurant Market](asia-pacific/hong-kong/food-beverages/hong-kong-quick-service-restaurant-market.md) | Hong Kong | Food Services and Hospitality | 2032 |
 | [Vietnam Luxury Hotels & Resorts Market](asia-pacific/vietnam/travel-hospitality/vietnam-luxury-hotels-resorts-market.md) | Vietnam | Travel and Hospitality | 2031 |
+| [Iraq New and Used Vehicle Market](middle-east-africa/iraq/automotive/iraq-new-vehicle-and-used-vehicle-market.md) | Iraq | Automotive and Mobility | 2032 |
+| [USA Oat Milk Market](north-america/united-states/food-beverages/usa-oat-milk-market.md) | United States | Food and Beverages | 2031 |
+| [Singapore Wealth Management Market](asia-pacific/singapore/financial-services/singapore-wealth-management-market.md) | Singapore | Financial Services | 2031 |
+| [United Arab Emirates Assets Under Management Market](middle-east-africa/uae/financial-services/united-arab-emirates-assets-under-management-market.md) | United Arab Emirates | Financial Services and Asset Management | 2031 |
+| [Vietnam Mattress and Sleep Wellness Market](asia-pacific/vietnam/consumer-goods/vietnam-mattress-and-sleep-wellness-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
