@@ -174,6 +174,12 @@ Designed for business leaders, analysts, researchers, strategy teams and investo
 | [Indonesia Animal Feed Market](reports/asia-pacific/indonesia/agriculture/indonesia-animal-feed-market.md) | Indonesia | Agriculture and Animal Care | 2032 |
 | [Global Fast Food and Quick Service Restaurants Market](reports/global/global/food-beverages/global-fast-food-quick-services-restaurants-market.md) | Global | Food and Beverages | 2031 |
 | [Global Hair Care Products Market](reports/global/global/consumer-goods/global-hair-care-products-market.md) | Global | Consumer Goods and Personal Care | 2031 |
+| [Saudi Arabia Dairy Market](reports/middle-east-africa/saudi-arabia/food-beverages/ksa-dairy-market.md) | Saudi Arabia | Food and Beverages | 2031 |
+| [Saudi Arabia Truck Market](reports/middle-east-africa/saudi-arabia/automotive/ksa-truck-market.md) | Saudi Arabia | Automotive and Mobility | 2031 |
+| [India Combine Harvester Market](reports/asia-pacific/india/agriculture/india-combine-harvester-market.md) | India | Agriculture and Animal Care | 2031 |
+| [Brazil EV Charging Networks Market](reports/latin-america/brazil/automotive/brazil-ev-charging-networks-market.md) | Brazil | Automotive and Electric Mobility | 2032 |
+| [Hong Kong Quick Service Restaurant Market](reports/asia-pacific/hong-kong/food-beverages/hong-kong-quick-service-restaurant-market.md) | Hong Kong | Food Services and Hospitality | 2032 |
+| [Vietnam Luxury Hotels & Resorts Market](reports/asia-pacific/vietnam/travel-hospitality/vietnam-luxury-hotels-resorts-market.md) | Vietnam | Travel and Hospitality | 2031 |
 <!-- catalog:end -->
 
 Browse the [research archive](reports/README.md) or the [machine-readable catalogue](index.json).
