@@ -180,5 +180,55 @@ Browse published market research by region, geography and industry. Figures are 
 | [Singapore Wealth Management Market](asia-pacific/singapore/financial-services/singapore-wealth-management-market.md) | Singapore | Financial Services | 2031 |
 | [United Arab Emirates Assets Under Management Market](middle-east-africa/uae/financial-services/united-arab-emirates-assets-under-management-market.md) | United Arab Emirates | Financial Services and Asset Management | 2031 |
 | [Vietnam Mattress and Sleep Wellness Market](asia-pacific/vietnam/consumer-goods/vietnam-mattress-and-sleep-wellness-market.md) | Vietnam | Consumer Goods and Home Furnishings | 2031 |
+| [Vietnam Biochar Market](asia-pacific/vietnam/agriculture/vietnam-biochar-market.md) | Vietnam | Agriculture and Environmental Materials | 2031 |
+| [South Africa Fleet Management Services Market](middle-east-africa/south-africa/automotive/south-africa-fleet-management-services-market.md) | South Africa | Automotive and Fleet Technology | 2031 |
+| [Saudi Arabia High Voltage Insulator Market](middle-east-africa/saudi-arabia/manufacturing/saudi-arabia-high-voltage-insulator-market.md) | Saudi Arabia | Power Transmission and Electrical Equipment | 2031 |
+| [Philippines Digital Banking and Open Finance Market](asia-pacific/philippines/financial-services/philippines-digital-banking-and-open-finance-market.md) | Philippines | Financial Services and Fintech | 2031 |
+| [North America Transportation Market](north-america/north-america/logistics/north-america-transportation-market.md) | North America | Transportation and Logistics | 2031 |
+| [North America Cold Brew Coffee Market](north-america/north-america/food-beverages/north-america-cold-brew-coffee-market.md) | North America | Food and Beverages | 2031 |
+| [Netherlands Animal Health and Veterinary Services Market](europe/netherlands/healthcare-biotechnology/netherlands-animal-health-and-veterinary-services-market.md) | Netherlands | Animal Health and Veterinary Services | 2031 |
+| [Nigeria Cold Chain and Pharma Logistics Market](middle-east-africa/nigeria/logistics/nigeria-cold-chain-pharma-logistics-market.md) | Nigeria | Cold Chain and Pharmaceutical Logistics | 2031 |
+| [Oman Online Specialty Coffee Subscription Market](middle-east-africa/oman/food-beverages/oman-online-specialty-coffee-subscription-retail-market.md) | Oman | Food and Beverages | 2031 |
+| [New Zealand Cold Chain Market](asia-pacific/new-zealand/logistics/new-zealand-cold-chain-industry.md) | New Zealand | Cold Chain Logistics | 2031 |
+| [Indonesia Biogas Market](asia-pacific/indonesia/chemicals/indonesia-biogas-market.md) | Indonesia | Renewable Energy and Industrial Waste Treatment | 2032 |
+| [Indonesia Marble Market](asia-pacific/indonesia/manufacturing/indonesia-marble-market.md) | Indonesia | Stone Materials and Construction | 2032 |
+| [KSA Food Market](middle-east-africa/saudi-arabia/food-beverages/ksa-food-market.md) | Saudi Arabia | Food and Beverages | 2031 |
+| [Indonesia Fintech Market](asia-pacific/indonesia/financial-services/indonesia-fintech-market.md) | Indonesia | Financial Services and Fintech | 2031 |
+| [Saudi Arabia Grocery Delivery Market](middle-east-africa/saudi-arabia/food-beverages/ksa-grocery-delivery-market.md) | Saudi Arabia | Grocery E-commerce and Delivery | 2031 |
+| [Indonesia Gluten-Free Products Market](asia-pacific/indonesia/food-beverages/indonesia-gluten-free-products-market.md) | Indonesia | Food and Beverages | 2032 |
+| [Indonesia Business Market](asia-pacific/indonesia/business-services/indonesia-business-market.md) | Indonesia | Business and Economic Activity | 2031 |
+| [India Online Furniture Rental & Leasing Platforms Market](asia-pacific/india/consumer-goods/india-online-furniture-rental-leasing-platforms-market.md) | India | Furniture Rental and Leasing | 2031 |
+| [India Online Travel and OTA Platforms Market](asia-pacific/india/travel-hospitality/india-online-travel-ota-platforms-market.md) | India | Travel and Digital Platforms | 2031 |
+| [India Orthopedic Devices Market](asia-pacific/india/healthcare-biotechnology/india-orthopedic-devices-market.md) | India | Orthopedic Medical Devices | 2032 |
+| [Germany Residential Real Estate Market](europe/germany/construction/germany-residential-real-estate-market.md) | Germany | Residential Real Estate | 2031 |
+| [Global Rice Market](global/global/agriculture/global-rice-market.md) | Global | Agriculture and Food | 2031 |
+| [Philippines Cold Storage Market](asia-pacific/philippines/logistics/philippines-cold-storage-market.md) | Philippines | Cold Storage and Warehousing | 2031 |
+| [Global Interior Design Services Market](global/global/construction/global-interior-design-services-market.md) | Global | Interior Design and Professional Services | 2031 |
+| [Mexico Sports Equipment & Fitness Retail Market](latin-america/mexico/consumer-goods/mexico-sports-equipment-and-fitness-retail-market.md) | Mexico | Sporting Goods and Fitness Retail | 2031 |
+| [Global Automotive Lighting Market](global/global/automotive/global-automotive-lighting-market.md) | Global | Automotive Components and Lighting | 2031 |
+| [Indonesia Stock Market](asia-pacific/indonesia/financial-services/indonesia-stock-market.md) | Indonesia | Capital Markets and Financial Services | 2031 |
+| [Indonesia Online Private Tutoring Market](asia-pacific/indonesia/education/indonesia-online-private-tutoring-market.md) | Indonesia | Education and Technology | 2031 |
+| [India Construction Equipment Market](asia-pacific/india/manufacturing/india-construction-equipment-market.md) | India | Construction Machinery and Equipment | 2031 |
+| [India Alkaline Battery Market](asia-pacific/india/consumer-goods/india-alkaline-battery-market.md) | India | Primary Batteries and Consumer Products | 2031 |
+| [India Automotive Aftermarket](asia-pacific/india/automotive/india-automotive-aftermarket-market.md) | India | Automotive Aftermarket and Replacement Parts | 2031 |
+| [India Artificial Intelligence (AI) Market](asia-pacific/india/technology/india-ai-market.md) | India | Artificial Intelligence and Technology Services | 2031 |
+| [Global Waste Management Market](global/global/manufacturing/global-waste-management-market.md) | Global | Waste Management and Environmental Services | 2031 |
+| [Global Sparkling Tea Market](global/global/food-beverages/global-sparkling-tea-market.md) | Global | Food and Beverages | 2031 |
+| [Europe Flower Pots Market](europe/europe/consumer-goods/europe-flower-pots-market.md) | Europe | Gardening and Household Products | 2031 |
+| [Europe Waste-to-Energy Market](europe/europe/chemicals/europe-waste-to-energy-market.md) | Europe | Waste-to-Energy and Environmental Infrastructure | 2031 |
+| [Europe Industrial Refrigeration Market](europe/europe/manufacturing/europe-industrial-refrigeration-market.md) | Europe | Industrial Refrigeration and Equipment | 2031 |
+| [China Wealth Management Market](asia-pacific/china/financial-services/china-wealth-management-market.md) | China | Financial Services and Asset Management | 2032 |
+| [India Intravenous Solutions Market](asia-pacific/india/healthcare-biotechnology/india-intravenous-solutions-market.md) | India | Pharmaceuticals and Sterile Medical Products | 2031 |
+| [India Home Fragrance Diffusers Market](asia-pacific/india/consumer-goods/india-home-fragrance-diffusers-market.md) | India | Home Fragrance and Consumer Products | 2031 |
+| [Global Hair Dryer Market](global/global/consumer-goods/global-hair-dryer-market.md) | Global | Consumer Appliances and Personal Care | 2032 |
+| [India Flavors and Fragrances Market](asia-pacific/india/chemicals/india-flavors-and-fragrances-market.md) | India | Flavors, Fragrances and Specialty Ingredients | 2032 |
+| [Middle East Oilfield and Drilling Services Market](middle-east-africa/middle-east/chemicals/middle-east-oilfield-and-drilling-services-market.md) | Middle East | Oilfield and Drilling Services | 2032 |
+| [India Phosphoric Acid Market](asia-pacific/india/chemicals/india-phosphoric-acid-market.md) | India | Phosphoric Acid and Fertilizer Inputs | 2032 |
+| [Global Bakery Products Market](global/global/food-beverages/global-bakery-products-market.md) | Global | Bakery Products and Food Manufacturing | 2032 |
+| [Global Stuffed Animal & Plush Toys Market](global/global/consumer-goods/global-stuffed-animal-plush-toys-market.md) | Global | Toys and Consumer Retail | 2032 |
+| [Global Confocal Microscope Market](global/global/healthcare-biotechnology/global-confocal-microscope-market.md) | Global | Scientific Instruments and Laboratory Technology | 2032 |
+| [Italy Logistics Real Estate Market](europe/italy/construction/italy-logistics-real-estate-market.md) | Italy | Logistics Real Estate and Warehousing | 2032 |
+| [Saudi Arabia Contact Lenses Market](middle-east-africa/saudi-arabia/healthcare-biotechnology/saudi-arabia-contact-lenses-market.md) | Saudi Arabia | Optical Products and Eye Care | 2032 |
+| [UAE Fruits and Vegetables Market](middle-east-africa/uae/food-beverages/uae-fruits-and-vegetables-market.md) | United Arab Emirates | Fresh Food and Agriculture | 2032 |
 
 See the [main catalogue](../README.md), [machine-readable registry](../index.json) and [publishing standards](../PUBLISHING.md).
